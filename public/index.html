@@ -869,21 +869,27 @@ function distM(a, b) {
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a[0])) * Math.cos(r(b[0])) * Math.sin(dLon / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
 }
-// KMZ ist ein ZIP: erste .kml-Datei darin entpacken
+// KMZ ist ein ZIP: erste .kml-Datei darin entpacken. Grössen aus dem Inhaltsverzeichnis am Ende lesen,
+// weil Google die Grösse im lokalen Kopf oft leer lässt (Datendeskriptor).
 async function unzipKml(buf) {
   const v = new DataView(buf), u8 = new Uint8Array(buf);
-  let i = 0;
-  while (i + 30 < buf.byteLength && v.getUint32(i, true) === 0x04034b50) {
-    const method = v.getUint16(i + 8, true), size = v.getUint32(i + 18, true);
-    const nLen = v.getUint16(i + 26, true), xLen = v.getUint16(i + 28, true);
-    const name = new TextDecoder().decode(u8.subarray(i + 30, i + 30 + nLen));
-    const start = i + 30 + nLen + xLen, data = u8.subarray(start, start + size);
-    if (/\.kml$/i.test(name)) {
-      if (method === 0) return new TextDecoder().decode(data);
-      if (method === 8) return await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text();
-      throw new Error("Unbekannte Komprimierung");
-    }
-    i = start + size;
+  let e = buf.byteLength - 22;
+  while (e >= 0 && v.getUint32(e, true) !== 0x06054b50) e--;
+  if (e < 0) throw new Error("KMZ ist beschädigt");
+  const count = v.getUint16(e + 10, true);
+  let c = v.getUint32(e + 16, true);
+  for (let n = 0; n < count && v.getUint32(c, true) === 0x02014b50; n++) {
+    const method = v.getUint16(c + 10, true), size = v.getUint32(c + 20, true);
+    const nLen = v.getUint16(c + 28, true), xLen = v.getUint16(c + 30, true), cLen = v.getUint16(c + 32, true);
+    const off = v.getUint32(c + 42, true);
+    const name = new TextDecoder().decode(u8.subarray(c + 46, c + 46 + nLen));
+    c += 46 + nLen + xLen + cLen;
+    if (!/\.kml$/i.test(name)) continue;
+    const start = off + 30 + v.getUint16(off + 26, true) + v.getUint16(off + 28, true);
+    const data = u8.slice(start, start + size);
+    if (method === 0) return new TextDecoder().decode(data);
+    if (method === 8) return await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text();
+    throw new Error("Unbekannte Komprimierung");
   }
   throw new Error("Keine KML-Datei in der KMZ gefunden");
 }

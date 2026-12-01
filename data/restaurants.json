@@ -1,46 +1,5 @@
 [
  {
-  "id": "6659E7B7-8FC8-4769-A38E-F22D935EF587",
-  "key": "5cafesinwohnquartieren",
-  "name": "5 Cafés in Wohnquartieren",
-  "title": "5 Cafés in Wohnquartieren",
-  "adresse": "Hofstrasse 19, 8032 Zürich",
-  "quelle": "text",
-  "tags": [
-   "Café",
-   "GASTRO",
-   "SCHWEIZ",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "Sara Lisa Schäubli | Entdecken | 25.1.2020",
-  "web": "https://kafiparadiesli.ch/",
-  "geaendert": "2022-03-05"
- },
- {
-  "id": "90F71FBA-42DE-442E-9E33-E312D011A8EB",
-  "key": "50zu5",
-  "name": "50 zu 5",
-  "title": "Rest. 50 zu 5",
-  "adresse": "Zollikerstrasse 6, 8008 Zürich",
-  "quelle": "bear",
-  "tags": [
-   "GASTRO",
-   "Restaurant",
-   "SCHWEIZ",
-   "Stadt",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "Atelier Caminada  | 24. Oktober 2018Langustinen-RavioliLust auf selbstgemachte Ravioli à la Caminada? Silvio Germann («Igniv») steht am Herd und zeigt wie’s geht.",
-  "web": "https://www.gaultmillau.ch/zuri-isst/50-zu-5-von-zurich-nach-berlin-und-zuruck#toggleNavigationAction",
-  "geaendert": "2026-11-10"
- },
- {
   "id": "8703CD43-9A0E-4CCA-82D8-D1FECCA15BB5",
   "key": "555thai",
   "name": "555+ (Thai)",
@@ -62,7 +21,7 @@
   "radar": true,
   "notiz": "WIE IN BANGKOK Thailändische Restaurants gibt es wie Sand am Karon Beach in Phuket. Trotzdem ist es schwer, dem immer gleichen Frühlingsrollen-Einheitsbrei zu entkommen und authentischen Street-Food wie in Bangkok zu finden. Und genau …",
   "web": "https://www.555thai.ch/",
-  "geaendert": "2026-11-09"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "014B945D-67E7-4C1B-850A-ACD03030582E",
@@ -216,7 +175,7 @@
   "key": "alpsteinberggasthausaescher",
   "name": "Alpstein: Berggasthaus Aescher",
   "title": "Alpstein: Berggasthaus Aescher",
-  "adresse": "Äscher, Wasserauen",
+  "adresse": "Äscher 1, 9057 Schwende",
   "quelle": "bear",
   "tags": [
    "Appenzell",
@@ -235,7 +194,7 @@
   "radar": true,
   "notiz": "Das Berggasthaus Aescher öffnet per Oktober wieder seine Zimmer.",
   "web": "http://www.aescher-ai.ch/impressum.html",
-  "geaendert": "2026-11-19"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "4767B856-5680-4452-974F-FBEBC1331D58",
@@ -2070,9 +2029,9 @@
  },
  {
   "id": "AB8BA151-C437-438F-BC78-8E71923C1F4D",
-  "key": "bergellrefugiumfurdesignliebhaber",
-  "name": "Bergell: Refugium für Designliebhaber",
-  "title": "Bergell: Refugium für Designliebhaber",
+  "key": "bergellbbpontisellastampa",
+  "name": "Bergell: B&B Pontisella Stampa",
+  "title": "Bergell: B&B Pontisella Stampa",
   "adresse": "Strada Cantonale 86, 7605 Stampa",
   "quelle": "text",
   "tags": [
@@ -2086,7 +2045,7 @@
   "radar": false,
   "notiz": "In einem alten Patrizierhaus im Tal vom Bergell lässt sich die Zeit vergessen.",
   "web": "http://www.pontisella-stampa.ch/",
-  "geaendert": "2024-07-30"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "6099128A-57AF-4C43-B161-1C85D22CF423",
@@ -2725,9 +2684,9 @@
  },
  {
   "id": "14A092F6-0A25-4842-98E5-456D08447B95",
-  "key": "burgaschisee",
-  "name": "Burgäschisee",
-  "title": "Burgäschisee",
+  "key": "burgaschiseerestseeblickburgaschi",
+  "name": "Burgäschisee: Rest. Seeblick Burgäschi",
+  "title": "Burgäschisee: Rest. Seeblick Burgäschi",
   "adresse": "Hauptstrasse 26, 4556 Burgäschi",
   "quelle": "bear",
   "tags": [
@@ -2744,7 +2703,7 @@
   "radar": true,
   "notiz": "Anfang Juli habe ich ein echtes Bijou entdeckt: den Burgäschisee bei Herzogenbuchsee BE. Umgeben von Wald und Schilf, bietet der kleine See alles, was der Mensch zum Glück braucht. Ich habe mich erst einmal in der Badi eingerichtet. Den …",
   "web": "https://www.solothurn-city.ch/de/solothurn-erleben/ausflugsziele/burgaeschisee",
-  "geaendert": "2026-11-11"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "E7E862DC-16C6-426B-9C1C-CD3C0BEEA248",
@@ -3629,29 +3588,6 @@
   "geaendert": "2026-11-11"
  },
  {
-  "id": "5CC56B74-8C17-4AE2-9182-32765D315C14",
-  "key": "chaletgipfeltreff",
-  "name": "Chalet Gipfeltreff",
-  "title": "Rest. Chalet Gipfeltreff",
-  "adresse": "Zollikerstrasse 6, 8008 Zürich",
-  "quelle": "bear",
-  "tags": [
-   "GASTRO",
-   "GASTRO/Küche",
-   "GASTRO/Küche/Fondue",
-   "Restaurant",
-   "SCHWEIZ",
-   "Stadt",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "Restaurant Gipfeltreff | Zollikerstrasse 6 | 8008 Zürich | Tel: 079 374 09 93 | eMail: info@chalet-gipfeltreff.ch",
-  "web": "https://www.chalet-gipfeltreff.ch/speisen",
-  "geaendert": "2026-11-11"
- },
- {
   "id": "30374186-1B07-4991-8DB2-3E2BD3298B30",
   "key": "char",
   "name": "Char",
@@ -4004,27 +3940,6 @@
   "notiz": "David’s Café & Bagel, Schaffhauserstrasse 573, 8052 Seebach",
   "web": "https://www.davidscafebagel.ch",
   "geaendert": "2022-03-05"
- },
- {
-  "id": "9C515811-67D9-429A-9292-D3E67FC228D3",
-  "key": "daymaker",
-  "name": "Day-Maker",
-  "title": "Rest. Day-Maker",
-  "adresse": "Seestrasse 6, 8702 Zollikon",
-  "quelle": "bear",
-  "tags": [
-   "GASTRO",
-   "Restaurant",
-   "SCHWEIZ",
-   "Stadt",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "Rest. DayMaker.pdf<!-- {\"embed\":\"true\", \"preview\":\"true\"} -->  http://www.day-maker.ch/images/stories/daymakerspeisekarte110516.pdf",
-  "web": "",
-  "geaendert": "2026-11-15"
  },
  {
   "id": "7835F479-8087-473C-A4F8-00C56DF00116",
@@ -4491,7 +4406,7 @@
   "key": "engadinhofzuortunterengadin",
   "name": "Engadin: Hof Zuort, Unterengadin",
   "title": "Engadin: Hof Zuort, Unterengadin",
-  "adresse": "Via da Zuort, 7550 Scuol",
+  "adresse": "Hof Zuort, 7556 Ramosch",
   "quelle": "bear",
   "tags": [
    "Engadin",
@@ -4505,9 +4420,9 @@
    "Winter"
   ],
   "radar": false,
-  "notiz": "Landwirtschaftsbetrieb, Residenz und eine Art Künstlerkolonie: Der Hof Zuort hat eine wechselvolle Geschichte hinter sich Foto: Bernd Grundmann",
+  "notiz": "Landwirtschaftsbetrieb, Residenz und eine Art Künstlerkolonie: Der Hof Zuort hat eine wechselvolle Geschichte hinter sich",
   "web": "http://www.zuort.ch",
-  "geaendert": "2026-11-15"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "FF8B35D7-3919-466A-B57B-ABA758528F83",
@@ -4829,28 +4744,6 @@
   "geaendert": "2026-11-09"
  },
  {
-  "id": "6E3CE027-78E8-476F-87F6-F936EB76F121",
-  "key": "fedt",
-  "name": "Fedt",
-  "title": "Rest. Fedt",
-  "adresse": "Brauerstrasse 37, 8004 Zürich",
-  "quelle": "bear",
-  "tags": [
-   "GASTRO",
-   "Radar",
-   "Restaurant",
-   "SCHWEIZ",
-   "Stadt",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": true,
-  "notiz": "Inspired by Denmark’s puristic cuisine and hand-crafted in Zurich’s very own «Kreis 4». Fine fast food, experimental cocktails and a mellow vibe – that’s fedt.",
-  "web": "",
-  "geaendert": "2026-11-09"
- },
- {
   "id": "09015097-F8D8-4DE1-975D-C7DCA9CD618F",
   "key": "fischersfritz",
   "name": "Fischer's Fritz",
@@ -5004,30 +4897,6 @@
   "notiz": "image6.svg+xml<!-- {\"embed\":\"true\"} -->http://www.paxmontana.ch/de/Startseite",
   "web": "http://www.paxmontana.ch/de/Startseite",
   "geaendert": "2026-11-11"
- },
- {
-  "id": "2A7FE174-4CCD-4B93-BD18-F19307AF4B8C",
-  "key": "foldinihelvtipoolbar",
-  "name": "Foldini (Helvti-Poolbar)",
-  "title": "Rest. Foldini (Helvti-Poolbar)",
-  "adresse": "Brown Boveri Pl. 3, 5400 Baden",
-  "quelle": "text",
-  "tags": [
-   "GASTRO",
-   "GASTRO/Küche",
-   "GASTRO/Küche/Italienisch",
-   "Radar",
-   "Restaurant",
-   "SCHWEIZ",
-   "Stadt",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": true,
-  "notiz": "Diesen Frühling bekommen wir kulinarischen Besuch: Ab dem 7. Mai 2026 bringt das Zürcher Team von Foldini seine handgemachten „pasta fresca ripiena“ an die Sihl. Nach ihrem Erfolg im Hauptbahnhof zieht es die fünf Freunde nun in die …",
-  "web": "https://www.foldini.ch/?utm_source=sfmc&utm_medium=email&utm_campaign=TA_ED_9_ENG_EM_NL_XX_ZUERITIPP_XX_2026-05-14&utm_term=2026-05-14&utm_content=6604117_",
-  "geaendert": "2026-05-14"
  },
  {
   "id": "FE963DA7-F5D2-4BEF-A773-374DB2F060CA",
@@ -6191,27 +6060,6 @@
   "geaendert": "2026-11-11"
  },
  {
-  "id": "CE85EEBB-7967-4B52-ADCB-BC106625AE85",
-  "key": "hombissalonschwamendingen",
-  "name": "Hombis Salon, Schwamendingen",
-  "title": "Rest. Hombis Salon, Schwamendingen",
-  "adresse": "Dialogweg 11, 8050 Zürich",
-  "quelle": "bear",
-  "tags": [
-   "GASTRO",
-   "Restaurant",
-   "SCHWEIZ",
-   "Stadt",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "Gäste für die Tavolata sind herzlich gebeten spätestens bis 19 Uhr einzutreffen.",
-  "web": "http://hombissalon.ch/hombi.php#",
-  "geaendert": "2026-11-11"
- },
- {
   "id": "A0458FF0-FBD9-41C1-AE3F-7FFC856DA39D",
   "key": "hombrechtikonhofkafibreitlen",
   "name": "Hombrechtikon: Hof-Kafi Breitlen",
@@ -6879,7 +6727,7 @@
   "radar": true,
   "notiz": "Das neue japanische Lokal im Kreis 5 will mehr als bloss eine Sushi-Bar sein. Der Plan geht auf. Und doch landet man am Ende beim Nigiri, zum Glück.",
   "web": "https://kju.ch/",
-  "geaendert": "2026-11-19"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "462A4175-5FE8-475C-8834-71630CF0D01C",
@@ -8653,19 +8501,22 @@
   "geaendert": "2026-11-15"
  },
  {
-  "id": "32A69380-7987-49CC-8A60-81344E98E365",
-  "key": "murgsagibeizsagistegsennastubelofthotel",
-  "name": "Murg: sagibeiz, sagisteg, sennästube & lofthotel",
-  "title": "Murg: sagibeiz, sagisteg, sennästube & lofthotel",
-  "adresse": "Alte Staatsstrasse 6, 8877 Murg",
+  "id": "E5EDA408-33E2-4C05-9457-490873E65221",
+  "key": "murgrestsagibeiz",
+  "name": "Murg: Rest. Sagibeiz",
+  "title": "Murg: Rest. Sagibeiz",
+  "adresse": "Alte Staatsstrasse, 8877 Quarten",
   "quelle": "bear",
   "tags": [
+   "Aussenraum",
    "Event",
    "GASTRO",
    "GASTRO/Küche",
+   "GASTRO/Küche/Brunch",
    "GASTRO/Küche/Fondue",
    "GASTRO/Küche/Gutbürgerlich",
    "Hotel",
+   "Party",
    "Restaurant",
    "SCHWEIZ",
    "UNTERWEGS",
@@ -8675,7 +8526,7 @@
   "radar": false,
   "notiz": "Das Restaurant sagibeiz in der ehemaligen Sägerei direkt am Walensee lädt mit der Seeterrasse, der gemütlichen Beiz und dem Barstübli zum Geniessen ein. Die Küche überrascht mit fantasievollen Gerichten aus lokalen Produkten. Der …",
   "web": "http://www.sagibeiz.ch/",
-  "geaendert": "2026-11-15"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "6BE984B9-0831-4B82-8BFA-B2C9C4D00287",
@@ -10501,32 +10352,6 @@
   "geaendert": "2026-11-11"
  },
  {
-  "id": "DB26195E-FC90-4BE7-B28D-24141BB57723",
-  "key": "sagibeizmurg",
-  "name": "Sagibeiz, Murg",
-  "title": "Rest. Sagibeiz, Murg",
-  "adresse": "Alte Staatsstrasse, 8877 Quarten",
-  "quelle": "bear",
-  "tags": [
-   "Aussenraum",
-   "Event",
-   "GASTRO",
-   "GASTRO/Küche",
-   "GASTRO/Küche/Brunch",
-   "GASTRO/Küche/Gutbürgerlich",
-   "Party",
-   "Restaurant",
-   "SCHWEIZ",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "Eventdoku.pdf<!-- {\"embed\":\"true\", \"preview\":\"true\"} -->",
-  "web": "",
-  "geaendert": "2026-11-15"
- },
- {
   "id": "173D7D73-40E5-450C-B0EC-A42EC4F9EE34",
   "key": "samigoamusement",
   "name": "Samigo Amusement",
@@ -11487,27 +11312,6 @@
   "notiz": "Spitz, Restaurant/Bar/Bistro, Museumstrasse 2, 8001 Zürich, 044 221 94 77, info@restaurantspitz.ch, http://restaurantspitz.ch",
   "web": "http://restaurantspitz.ch",
   "geaendert": "2022-03-05"
- },
- {
-  "id": "C89CB10A-6FA3-4097-8C76-CEB724A3D5DD",
-  "key": "stadthallepopup",
-  "name": "Stadthalle (Pop-Up)",
-  "title": "Rest. Stadthalle (Pop-Up)",
-  "adresse": "Morgartenstrasse 5, 8004 Zürich",
-  "quelle": "text",
-  "tags": [
-   "GASTRO",
-   "Pop-Up",
-   "Restaurant",
-   "SCHWEIZ",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "Die drei von der Stadthalle: Organisator Valentin Diem, Küchenchef Nenad Mlinarevic, Host und Sommelier Patrick Schindler (v.l.). Bild: Sabina Bobst (5 Bilder)",
-  "web": "",
-  "geaendert": "2026-11-15"
  },
  {
   "id": "C387BD65-C20A-4158-A9E6-3D635BCF4A73",
@@ -12545,9 +12349,9 @@
  },
  {
   "id": "044ABB92-B0D7-4A1F-B060-0A2503E75E26",
-  "key": "valliosteriasascolamaggiatal",
-  "name": "Valli: Osteria Sascola (Maggiatal)",
-  "title": "Valli: Osteria Sascola (Maggiatal)",
+  "key": "valliosteriasascolalinesciomaggiatal",
+  "name": "Valli: Osteria Sascola, Linescio (Maggiatal)",
+  "title": "Valli: Osteria Sascola, Linescio (Maggiatal)",
   "adresse": "Al Stradón 3, 6682 Linescio",
   "quelle": "bear",
   "tags": [
@@ -12564,7 +12368,7 @@
   "radar": false,
   "notiz": "Das rote Häuschen ist innen so freundlich wie aussen.",
   "web": "https://osteriasascola.ch/",
-  "geaendert": "2026-11-15"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "4773AED1-772F-41FD-909C-AE232FA51D67",
@@ -13717,26 +13521,6 @@
   "notiz": "Clip-Quelle:Landgasthof Fähre / Pizzeria-Ristorante-Gelateria da Massimo",
   "web": "https://www.landgasthof-faehre.ch/",
   "geaendert": "2026-11-09"
- },
- {
-  "id": "5B0B65BF-A464-4E68-BD85-4150412DBA90",
-  "key": "zurich",
-  "name": "Zürich",
-  "title": "Zürich",
-  "adresse": "Rue de l'Industrie 22, 1951 Sion",
-  "quelle": "text",
-  "tags": [
-   "Bar",
-   "GASTRO",
-   "SCHWEIZ",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "\\[image7.svg+xml\\<!-- {\"embed\":\"true\"} -->](https://www.provins.ch/de/)\\[image6.svg+xml\\<!-- {\"embed\":\"true\"} -->](https://www.provins.ch/de/)\\[image7.svg+xml\\<!-- {\"embed\":\"true\"} -->](https://www.provins.ch/de/)\\[image6.svg+xml\\<!-- …",
-  "web": "https://www.provins.ch/de/seiten/empfangen/zurich-2088#top-body",
-  "geaendert": "2024-07-30"
  },
  {
   "id": "706E3EF1-7168-478B-9C3F-6B4A8D0C5232",

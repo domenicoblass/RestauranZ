@@ -204,6 +204,28 @@ html.ios body.editing .head { flex-wrap: nowrap } html.ios body.editing .tool { 
 #outbox button { border-radius: 999px; padding: 8px 14px; font: 700 15px var(--font); background: var(--accent); color: var(--accent-ink); border: 0 }
 .edit-row a.btn { display: inline-flex; align-items: center; padding: 6px 9px; font-size: 13px; font-weight: 600; border-radius: 8px; border: 1px solid var(--line); color: var(--fg); text-decoration: none; background: var(--bg) }
 .notebox { flex-basis: 100%; margin: 6px 0 0; font-size: 13px; line-height: 1.4; color: var(--fg); background: var(--accent-soft); border-radius: 8px; padding: 8px 10px }
+/* Export für Google My Maps */
+#exp { width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); padding: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--fg); box-shadow: 0 12px 40px rgba(0,0,0,.3) }
+#exp::backdrop { background: rgba(10,16,24,.45) }
+#exp .in { padding: 18px 18px 20px; display: grid; gap: 14px }
+#exp h2 { margin: 0; font: 700 28px/1 var(--display); display: flex; align-items: center; gap: 10px }
+#exp h2 .x { margin-left: auto; font-size: 18px; padding: 4px 10px; line-height: 1 }
+#exp h3 { margin: 0 0 6px; font: 700 19px/1.1 var(--display) }
+#exp p { margin: 0; font-size: 14px; color: var(--muted) }
+#exp .step { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 10px; background: var(--bg) }
+#exp .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+#exp label.file { display: inline-flex; align-items: center; font: 600 14px var(--font); border-radius: 10px; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); padding: 8px 12px; cursor: pointer }
+#exp label.file input { position: absolute; width: 1px; height: 1px; opacity: 0 }
+#exp label.chk { display: flex; gap: 8px; align-items: center; font-size: 14px }
+#exp .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px }
+#exp .stats div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; display: grid }
+#exp .stats b { font: 700 26px/1 var(--display); font-variant-numeric: tabular-nums }
+#exp .stats span { font-size: 12px; color: var(--muted) }
+#exp .stats .miss b { color: var(--pin) }
+#exp details summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--accent) }
+#exp details ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; max-height: 180px; overflow: auto; display: grid; gap: 2px }
+#exp .msg { font-size: 13px; color: var(--muted) } #exp .msg.bad { color: var(--warn) } #exp .msg.ok { color: var(--ok) }
+#exp ol { margin: 0; padding-left: 20px; font-size: 14px; color: var(--muted); display: grid; gap: 3px }
 </style>
 </head>
 <body>
@@ -213,6 +235,7 @@ html.ios body.editing .head { flex-wrap: nowrap } html.ios body.editing .tool { 
     <h1><img class="logo" src="/icon-192.png" alt="" width="66" height="66">RestauranZ</h1>
     <div class="tools">
       <button id="mode" class="tool" type="button" aria-pressed="false" title="Adressen zuordnen">Adressen</button>
+      <button id="expBtn" class="tool" type="button" title="CSV für Google My Maps">Export</button>
       <a class="tool" href="/aenderungen.html">Änderungen</a>
     </div>
   </div>
@@ -235,6 +258,43 @@ html.ios body.editing .head { flex-wrap: nowrap } html.ios body.editing .tool { 
   <ul id="list"></ul>
 </aside>
 <div id="outbox" hidden><span id="outboxText"></span><button type="button" id="outboxSend" class="primary">An Bear senden</button></div>
+<dialog id="exp" aria-labelledby="expTitle">
+  <div class="in">
+    <h2 id="expTitle">Export für My Maps <button type="button" class="x" id="expClose" aria-label="Schliessen">✕</button></h2>
+    <div class="step">
+      <h3>1. Bestehende Karte abgleichen</h3>
+      <p>In Google My Maps: Menü ⋮ bei der Karte → «In KML/KMZ exportieren» (ganze Karte, Häkchen bei «Als KML exportieren»). Die Datei hier wählen. KMZ geht auch.</p>
+      <div class="row"><label class="file">KML-Datei wählen<input type="file" id="expFile" accept=".kml,.kmz,application/vnd.google-earth.kml+xml,application/vnd.google-earth.kmz"></label><span class="msg" id="expMsg">Noch keine Datei gewählt.</span></div>
+      <div id="expRes" hidden>
+        <div class="stats">
+          <div><b id="expOn">0</b><span>schon auf My Maps</span></div>
+          <div class="miss"><b id="expMiss">0</b><span>fehlen dort</span></div>
+          <div><b id="expOnly">0</b><span>nur auf My Maps</span></div>
+        </div>
+        <details id="expMissWrap"><summary>Fehlende anzeigen</summary><ul id="expMissList"></ul></details>
+        <details id="expOnlyWrap"><summary>Nur auf My Maps (nicht in RestauranZ)</summary><ul id="expOnlyList"></ul></details>
+      </div>
+    </div>
+    <div class="step">
+      <h3>2. CSV herunterladen</h3>
+      <label class="chk"><input type="checkbox" id="expScope"><span>Nur aktuelle Auswahl (<span id="expScopeN">0</span> statt <span id="expAllN">0</span>)</span></label>
+      <div class="row">
+        <button type="button" class="primary" id="expDlMiss" disabled>Nur fehlende</button>
+        <button type="button" id="expDlAll">Alle Lokale</button>
+      </div>
+      <p>Spalten wie bisher: Name, Adresse, Bear (Link zur Notiz).</p>
+    </div>
+    <div class="step">
+      <h3>3. In My Maps importieren</h3>
+      <ol>
+        <li>CSV in Google Drive sichern (in Safari klappt der direkte Upload nicht).</li>
+        <li>In My Maps «Ebene hinzufügen» → «Importieren» → «Google Drive» → Datei wählen.</li>
+        <li>Ortsspalte «Adresse», Titelspalte «Name».</li>
+      </ol>
+      <p>Für einen Neustart die alte Ebene löschen und «Alle Lokale» importieren.</p>
+    </div>
+  </div>
+</dialog>
 <div id="map" role="region" aria-label="Karte"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -795,6 +855,155 @@ let qTimer;
 $("q").value = store.get("guide.q", "");
 $("q").addEventListener("input", () => { clearTimeout(qTimer); qTimer = setTimeout(() => { store.set("guide.q", $("q").value); render(false); }, 150); });
 $("reset").onclick = () => { selected.clear(); store.set("guide.tags", []); $("q").value = ""; store.set("guide.q", ""); render(true); };
+
+// ---------- Export für Google My Maps ----------
+// KML der bestehenden Karte einlesen, mit den Einträgen abgleichen und CSV (Name, Adresse, Bear) erstellen
+const BEAR_LINK = "https://domenicoblass.github.io/bear-link/?t=";
+const GENERIC = /^(rest|restaurant|ristorante|grotto|osteria|hotel|cafe|bar|bistro|gasthaus|gasthof|trattoria|pizzeria)$/;
+// «Ort: Rest. Name» → «name»; Ortsvorsatz zuerst weg, dann allgemeine Wörter
+const normName = s => { const n = fold(String(s || "")).replace(/^[^:]{1,40}:\s*/, "").replace(/^((rest|restaurant|ristorante|grotto|osteria|hotel|cafe|bar|gasthaus|gasthof|trattoria)\.?[\s/]+)+/, "").replace(/[^a-z0-9]+/g, ""); return GENERIC.test(n) ? "" : n; };
+const words = s => new Set(fold(String(s || "")).split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^(rest|restaurant|ristorante|grotto|osteria|hotel|bistro|cafe|zurich)$/.test(w)));
+function distM(a, b) {
+  const R = 6371000, r = x => x * Math.PI / 180;
+  const dLat = r(b[0] - a[0]), dLon = r(b[1] - a[1]);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a[0])) * Math.cos(r(b[0])) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+// KMZ ist ein ZIP: erste .kml-Datei darin entpacken
+async function unzipKml(buf) {
+  const v = new DataView(buf), u8 = new Uint8Array(buf);
+  let i = 0;
+  while (i + 30 < buf.byteLength && v.getUint32(i, true) === 0x04034b50) {
+    const method = v.getUint16(i + 8, true), size = v.getUint32(i + 18, true);
+    const nLen = v.getUint16(i + 26, true), xLen = v.getUint16(i + 28, true);
+    const name = new TextDecoder().decode(u8.subarray(i + 30, i + 30 + nLen));
+    const start = i + 30 + nLen + xLen, data = u8.subarray(start, start + size);
+    if (/\.kml$/i.test(name)) {
+      if (method === 0) return new TextDecoder().decode(data);
+      if (method === 8) return await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text();
+      throw new Error("Unbekannte Komprimierung");
+    }
+    i = start + size;
+  }
+  throw new Error("Keine KML-Datei in der KMZ gefunden");
+}
+function parseKml(text) {
+  const doc = new DOMParser().parseFromString(text, "application/xml");
+  if (doc.querySelector("parsererror")) throw new Error("Datei ist kein gültiges KML");
+  const out = [];
+  for (const pm of doc.getElementsByTagNameNS("*", "Placemark")) {
+    const kid = tag => [...pm.getElementsByTagNameNS("*", tag)];
+    const data = {};
+    for (const d of kid("Data")) data[d.getAttribute("name")] = d.getElementsByTagNameNS("*", "value")[0]?.textContent.trim() || "";
+    const desc = kid("description")[0]?.textContent || "";
+    const name = (kid("name")[0]?.textContent || data.Name || "").trim();
+    const c = (kid("coordinates")[0]?.textContent || "").trim().split(/\s+/)[0].split(",");
+    const pos = c.length >= 2 && !isNaN(+c[0]) && !isNaN(+c[1]) ? [+c[1], +c[0]] : null;
+    // Bear-Link (…/bear-link/?t=Titel) aus Daten oder Beschreibung
+    let bear = null;
+    const m = (Object.values(data).join(" ") + " " + desc).match(/bear-link\/?\?t=([^\s"'<&]+)/);
+    if (m) { try { bear = decodeURIComponent(m[1].replace(/\+/g, " ")); } catch { bear = m[1]; } }
+    out.push({ name, adresse: data.Adresse || data.Address || "", bear, pos });
+  }
+  return out;
+}
+// Ein Eintrag gilt als «schon auf My Maps», wenn Bear-Titel, Name oder Ort passt
+function compareKml(items, marks) {
+  const byTitle = new Map(), byName = new Map();
+  marks.forEach((m, i) => {
+    const t = m.bear && normName(m.bear), n = normName(m.name);
+    if (t && !byTitle.has(t)) byTitle.set(t, i);
+    if (n && !byName.has(n)) byName.set(n, i);
+  });
+  const used = new Set(), found = new Map();
+  const take = (d, i) => { found.set(d.id, i); used.add(i); };
+  const near = (m, d, max) => !m.pos || d.lat == null || distM(m.pos, [d.lat, d.lon]) < max;
+  // 1. gleicher Bear-Titel oder gleicher Name
+  for (const d of items) {
+    const t = normName(d.title), n = normName(d.name);
+    const i = [byTitle.get(t), byTitle.get(n), byName.get(n), byName.get(t)].find(x => x != null);
+    if (i != null && near(marks[i], d, 20000)) take(d, i);
+  }
+  // 2. ähnlicher Name in der Nähe, 3. fast gleicher Ort mit gemeinsamem Wort
+  for (const d of items) {
+    if (found.has(d.id)) continue;
+    const n = normName(d.name), w = words(d.name);
+    let best = null, bd = Infinity;
+    marks.forEach((m, j) => {
+      if (used.has(j)) return;
+      const k = normName(m.name);
+      const dist = m.pos && d.lat != null ? distM(m.pos, [d.lat, d.lon]) : null;
+      const similar = n.length >= 6 && k.length >= 6 && (k.includes(n) || n.includes(k));
+      const shared = [...words(m.name)].some(x => w.has(x));
+      const ok = (similar && (dist == null || dist < 3000)) || (dist != null && (dist < 20 || (dist < 150 && shared)));
+      const score = dist ?? 5000;
+      if (ok && score < bd) { best = j; bd = score; }
+    });
+    if (best != null) take(d, best);
+  }
+  return { found, only: marks.filter((_, i) => !used.has(i)) };
+}
+const csvCell = v => { v = String(v ?? ""); return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+function toCsv(items) {
+  // Kopfzeile ohne Anführungszeichen und ohne BOM, sonst lehnt My Maps die Spalten ab
+  const rows = ["Name,Adresse,Bear"];
+  for (const d of items) rows.push([d.name, d.adresse, BEAR_LINK + encodeURIComponent(d.title || d.name)].map(csvCell).join(","));
+  return rows.join("\r\n") + "\r\n";
+}
+async function saveCsv(items, fname) {
+  const blob = new Blob([toCsv(items)], { type: "text/csv;charset=utf-8" });
+  const file = new File([blob], fname, { type: "text/csv" });
+  // iPhone/iPad: Teilen-Menü (z. B. «In Drive sichern»); sonst normal herunterladen
+  if (document.documentElement.classList.contains("ios") && navigator.canShare?.({ files: [file] })) {
+    try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === "AbortError") return; }
+  }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = fname;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
+const exp = { marks: null, result: null };
+const exportable = () => ($("expScope").checked ? lastFiltered : DATA).filter(d => d.adresse || d.lat != null);
+function renderExport() {
+  $("expAllN").textContent = DATA.filter(d => d.adresse || d.lat != null).length;
+  $("expScopeN").textContent = lastFiltered.filter(d => d.adresse || d.lat != null).length;
+  const items = exportable();
+  $("expDlAll").textContent = `Alle Lokale (${items.length})`;
+  if (!exp.marks) { $("expRes").hidden = true; $("expDlMiss").disabled = true; $("expDlMiss").textContent = "Nur fehlende"; return; }
+  exp.result = compareKml(items, exp.marks);
+  const miss = items.filter(d => !exp.result.found.has(d.id));
+  $("expRes").hidden = false;
+  $("expOn").textContent = items.length - miss.length;
+  $("expMiss").textContent = miss.length;
+  $("expOnly").textContent = exp.result.only.length;
+  const fill = (ul, arr) => { ul.innerHTML = arr.map(x => `<li>${esc(x)}</li>`).join(""); };
+  fill($("expMissList"), miss.map(d => d.name + (d.adresse ? ", " + d.adresse : "")));
+  fill($("expOnlyList"), exp.result.only.map(m => m.name || "(ohne Namen)"));
+  $("expMissWrap").hidden = !miss.length; $("expOnlyWrap").hidden = !exp.result.only.length;
+  $("expDlMiss").disabled = !miss.length;
+  $("expDlMiss").textContent = `Nur fehlende (${miss.length})`;
+}
+$("expBtn").onclick = () => { renderExport(); $("exp").showModal(); };
+$("expClose").onclick = () => $("exp").close();
+$("exp").addEventListener("click", e => { if (e.target === $("exp")) $("exp").close(); });
+$("expScope").onchange = renderExport;
+$("expFile").onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  const msg = $("expMsg"); msg.className = "msg"; msg.textContent = "Lese …";
+  try {
+    const buf = await f.arrayBuffer();
+    const u8 = new Uint8Array(buf, 0, 2);
+    const text = u8[0] === 0x50 && u8[1] === 0x4b ? await unzipKml(buf) : new TextDecoder().decode(buf);
+    exp.marks = parseKml(text);
+    msg.className = "msg ok"; msg.textContent = `${f.name}: ${exp.marks.length} Orte gelesen.`;
+  } catch (err) {
+    exp.marks = null; msg.className = "msg bad"; msg.textContent = "Konnte die Datei nicht lesen: " + err.message;
+  }
+  renderExport();
+};
+const stamp = () => new Date().toISOString().slice(0, 10);
+$("expDlAll").onclick = () => saveCsv(exportable(), `RestauranZ-alle-${stamp()}.csv`);
+$("expDlMiss").onclick = () => { const items = exportable(); saveCsv(items.filter(d => !exp.result.found.has(d.id)), `RestauranZ-neu-${stamp()}.csv`); };
 
 (async function start() {
   renderRegions();

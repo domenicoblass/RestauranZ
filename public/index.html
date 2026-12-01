@@ -947,7 +947,12 @@ function compareKml(items, marks) {
     });
     if (best != null) take(d, best);
   }
-  return { found, only: marks.filter((_, i) => !used.has(i)) };
+  // Dieselben Orte können in mehreren Ebenen stehen: auch Doppel eines gefundenen Orts gelten als bekannt
+  const known = new Set();
+  for (const d of DATA) for (const k of [normName(d.title), normName(d.name)]) if (k) known.add(k);
+  const isKnown = (m, i) => used.has(i) || [normName(m.bear), normName(m.name)].some(k => k && known.has(k)) ||
+    (m.pos && [...used].some(j => marks[j].pos && distM(m.pos, marks[j].pos) < 30 && normName(marks[j].name) === normName(m.name)));
+  return { found, only: marks.filter((m, i) => !isKnown(m, i)) };
 }
 const csvCell = v => { v = String(v ?? ""); return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
 function toCsv(items) {

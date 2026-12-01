@@ -4331,6 +4331,30 @@
   "geaendert": "2026-11-11"
  },
  {
+  "id": "17A0591C-2884-4314-A4FB-4216C33E6B28",
+  "key": "eisenhof",
+  "name": "Eisenhof",
+  "title": "Rest. Eisenhof",
+  "adresse": "Gasometerstrasse 20, 8005 Zürich",
+  "quelle": "text",
+  "tags": [
+   "GASTRO",
+   "GASTRO/Küche",
+   "GASTRO/Küche/Fleisch",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "Stadt",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Eisenhof | Gasometerstrasse 20 | 8005 Zürich",
+  "web": "https://4qh63krk.r.eu-north-1.awstrack.me/L0/https:%2F%2Fwww.restauranteisenhof.ch%2F/1/011001a22fa0036a-7d9a936b-6dbe-430d-b370-a9eabd96b33d-000000/FN0GZ0cwxfrR-Q43NgGWG2mvqp0=258",
+  "geaendert": "2026-12-01"
+ },
+ {
   "id": "9750788E-0B3F-4A59-9616-8C2A07EAF6FD",
   "key": "ellikongasthauszumschiff",
   "name": "Ellikon: Gasthaus zum Schiff",
@@ -12885,6 +12909,26 @@
   "geaendert": "2022-03-05"
  },
  {
+  "id": "0B81D89E-AD54-4D5E-BC3E-D9ADBD0A6BC5",
+  "key": "weissesrossli",
+  "name": "Weisses Rössli",
+  "title": "Rest. Weisses Rössli",
+  "adresse": "Bederstrasse 96, 8002 Zürich",
+  "quelle": "text",
+  "tags": [
+   "GASTRO",
+   "Restaurant",
+   "SCHWEIZ",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": false,
+  "notiz": "Ein Gericht wie ein Gemälde: Langostinos im Restaurant Weisses Rössli.",
+  "web": "http://tagi.ch/22782100",
+  "geaendert": "2026-10-08"
+ },
+ {
   "id": "D70BE748-1760-407C-BDC3-E059A8DC914D",
   "key": "weissesrossli",
   "name": "Weisses Rössli",
@@ -12905,26 +12949,6 @@
   "notiz": "«‹Zürischum›, das passt!», finden mein Begleiter Oliver und ich beim Blick auf die Weinkarte. So heisst der Brut Blanc De Noirs (14.50 Fr./dl), mit dem wir auf seine Rückkehr aus dem Ausland anstossen wollen.",
   "web": "",
   "geaendert": "2026-11-09"
- },
- {
-  "id": "0B81D89E-AD54-4D5E-BC3E-D9ADBD0A6BC5",
-  "key": "weissesrossli",
-  "name": "Weisses Rössli",
-  "title": "Rest. Weisses Rössli",
-  "adresse": "Bederstrasse 96, 8002 Zürich",
-  "quelle": "text",
-  "tags": [
-   "GASTRO",
-   "Restaurant",
-   "SCHWEIZ",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "Ein Gericht wie ein Gemälde: Langostinos im Restaurant Weisses Rössli.",
-  "web": "http://tagi.ch/22782100",
-  "geaendert": "2026-10-08"
  },
  {
   "id": "BB29E9DB-67D7-4FA6-B686-3FD4C134675C",
@@ -12960,13 +12984,14 @@
    "GASTRO",
    "GASTRO/Küche",
    "GASTRO/Küche/Indisch",
+   "Radar",
    "Restaurant",
    "SCHWEIZ"
   ],
-  "radar": false,
+  "radar": true,
   "notiz": "Wer die indische Küche mag, hat im Unterland wenig Auswahl. Das wollen die neuen Pächter im Riegelhof in Wil ändern und gleichzeitig die Schweizer Küche pflegen.",
   "web": "https://www.zuonline.ch/restaurant-riegelhof-wil-sie-bringen-die-indische-kueche-ins-rafzerfeld-538914176591",
-  "geaendert": "2024-11-03"
+  "geaendert": "2026-12-01"
  },
  {
   "id": "EE113F61-8298-4B95-A385-B7CB1205B9FC",
@@ -13012,6 +13037,27 @@
   "notiz": "[info@hecht-winkel.ch](https://www.hecht-winkel.ch/mailto:info@hecht-winkel.ch",
   "web": "https://www.hecht-winkel.ch/",
   "geaendert": "2026-11-09"
+ },
+ {
+  "id": "F0129C89-B258-4CF4-B883-4881475103AA",
+  "key": "winterthurrestbloom",
+  "name": "Winterthur: Rest. Bloom",
+  "title": "Winterthur: Rest. Bloom",
+  "adresse": "Stadthausstrasse 4, 8400 Winterthur",
+  "quelle": "text",
+  "tags": [
+   "GASTRO",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Der gebeizte Lachs aus Schlatt mit Sauerkraut und Brombeeren besticht mit süss-sauren Noten.",
+  "web": "https://phwin.ch/restaurant-und-bar-bloom/",
+  "geaendert": "2026-11-22"
  },
  {
   "id": "CEBD34A6-B149-4E50-BD75-C3D0CB81E25B",

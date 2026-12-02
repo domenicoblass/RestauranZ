@@ -52,6 +52,8 @@ body { background: var(--bg); color: var(--fg); font: 15px/1.45 var(--font); dis
 #regions button.menu .caret { font-size: 11px; opacity: .6; margin-left: 2px; transition: transform .15s }
 #regions button.menu.open .caret { transform: rotate(180deg) }
 #regions button.menu.open:not([aria-pressed="true"]) { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg) }
+#regions a.gmaps { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; min-height: 76px; border-radius: 16px; font: 600 17px var(--font); padding: 8px 16px 8px 12px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); text-decoration: none }
+#regions a.gmaps img { width: 30px; height: 30px; display: block; border-radius: 6px }
 #subnav { display: flex; flex-wrap: wrap; gap: 6px }
 #subnav.ort { flex-wrap: wrap; row-gap: 6px }
 #subnav.ort button { display: inline-flex; align-items: center; gap: 8px; min-height: 60px; border-radius: 14px; font-size: 16px; padding: 6px 14px 6px 10px }
@@ -167,8 +169,18 @@ ul#list { list-style: none; margin: 0; padding: 0; overflow: auto; flex: 1; min-
   body { grid-template-columns: 100%; grid-template-rows: auto 38% minmax(0, 1fr) }
   #map { grid-row: 2 } #side { grid-row: 3; border-right: 0; border-top: 1px solid var(--line) }
   h1 { font-size: 3.2rem } .logo { width: 56px; height: 56px }
-  /* Hauptleiste auf dem Handy: alle sechs Knöpfe sichtbar, 3 × 2 */
-  #regions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; overflow: visible }
+  /* Hauptleiste auf dem Handy: alle Knöpfe sichtbar, in zwei Reihen */
+  /* Oben Radar, Ziel, Alle, Google (je ein Viertel), darunter Ort, Küche, Typ (je ein Drittel) */
+  #regions { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; overflow: visible }
+  #regions > * { grid-column: span 3 }
+  #regions > button.menu { grid-column: span 4; order: 2 }
+  #regions a.gmaps { order: 1 }
+  #regions button.menu .caret { display: none }
+  #regions button, #regions a.gmaps { overflow: hidden }
+  #regions .lbl { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+  #regions img.wappen { flex: none }
+  #regions a.gmaps { min-height: 48px; font-size: 15px; gap: 5px; padding: 4px 6px; justify-content: center; border-radius: 12px; min-width: 0 }
+  #regions a.gmaps img { width: 22px; height: 22px }
   #regions button { min-height: 48px; font-size: 15px; gap: 5px; padding: 4px 6px; justify-content: center; border-radius: 12px; min-width: 0 }
   #regions button:not(:has(img)) { padding: 4px 6px }
   #regions button.menu .ico { font-size: 18px }
@@ -300,6 +312,7 @@ html.ios body.editing .head { flex-wrap: nowrap } html.ios body.editing .tool { 
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
+const MYMAPS = "https://www.google.com/maps/d/edit?hl=de&mid=1kOgoNvpWlheLuv1ta6ZzqpscE50FzJY&ll=46.84134214098505%2C8.541063200000032&z=9";
 // Regionen wie in Unterwegz: je ein Bear-Tag
 // [Name, Bear-Tag, Wappen, Unterregion]
 const REGIONS = [["Alle", null, "schweiz"], ["Zürich", "Zürich+", "zuerich"], ["Tössriederen", "Eglisau+", "toessriederen"], ["Lachen", "Lachen+", "lachen"], ["Grono", "Grono", "grono"], ["Locarnese", "Locarnese", "locarno"], ["Ticino", "Ticino+", "ticino"], ["Sopraceneri", "Sopraceneri", "ticino", "sub"], ["Sottoceneri", "Sottoceneri", "ticino", "sub"]];
@@ -542,13 +555,18 @@ function renderRegions() {
   });
   const reg = region ? REGIONS.find(r => r[1] === region) : null;
   const menu = (key, icon, text, active, title) => {
-    const b = btn("menu" + (openMenu === key ? " open" : ""), `<span class="ico">${icon}</span>${esc(text)}<span class="caret">▾</span>`, active, title,
+    const b = btn("menu" + (openMenu === key ? " open" : ""), `<span class="ico">${icon}</span><span class="lbl">${esc(text)}</span><span class="caret">▾</span>`, active, title,
       () => { openMenu = openMenu === key ? null : key; renderRegions(); });
     b.setAttribute("aria-expanded", openMenu === key);
   };
   menu("ort", "📍", reg ? reg[0] : "Ort", !!region, "Ort wählen");
   menu("kueche", k ? (KUECHE_ICON[label(k)] || "🥘") : "🥘", k ? label(k) : "Küche", !!k, "Küche wählen");
   menu("typ", ty ? (TYP_ICON[ty] || "🍽️") : "🍽️", ty || "Typ", !!ty, "Typ wählen");
+  // Ganz rechts: eigene Karte in Google My Maps
+  const g = document.createElement("a");
+  g.className = "gmaps"; g.href = MYMAPS; g.target = "_blank"; g.rel = "noopener"; g.title = "Karte in Google My Maps öffnen";
+  g.innerHTML = '<img src="/icons/google-maps-app.png" alt="">Google';
+  box.appendChild(g);
   renderSubnav();
 }
 function renderSubnav() {

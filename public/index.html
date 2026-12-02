@@ -222,6 +222,7 @@ html.ios body.editing .head { flex-wrap: nowrap } html.ios body.editing .tool { 
 #exp .stats b { font: 700 26px/1 var(--display); font-variant-numeric: tabular-nums }
 #exp .stats span { font-size: 12px; color: var(--muted) }
 #exp .stats .miss b { color: var(--pin) }
+#exp a { color: var(--accent) }
 #exp details summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--accent) }
 #exp details ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; max-height: 180px; overflow: auto; display: grid; gap: 2px }
 #exp .msg { font-size: 13px; color: var(--muted) } #exp .msg.bad { color: var(--warn) } #exp .msg.ok { color: var(--ok) }
@@ -260,10 +261,10 @@ html.ios body.editing .head { flex-wrap: nowrap } html.ios body.editing .tool { 
 <div id="outbox" hidden><span id="outboxText"></span><button type="button" id="outboxSend" class="primary">An Bear senden</button></div>
 <dialog id="exp" aria-labelledby="expTitle">
   <div class="in">
-    <h2 id="expTitle">Export für My Maps <button type="button" class="x" id="expClose" aria-label="Schliessen">✕</button></h2>
+    <h2 id="expTitle">Export für <a href="https://www.google.com/maps/d/edit?hl=de&amp;mid=1kOgoNvpWlheLuv1ta6ZzqpscE50FzJY&amp;ll=46.84134214098505%2C8.541063200000032&amp;z=9" target="_blank" rel="noopener">My Maps</a> <button type="button" class="x" id="expClose" aria-label="Schliessen">✕</button></h2>
     <div class="step">
       <h3>1. Bestehende Karte abgleichen</h3>
-      <p>In Google My Maps: Menü ⋮ bei der Karte → «In KML/KMZ exportieren» (ganze Karte, Häkchen bei «Als KML exportieren»). Die Datei hier wählen. KMZ geht auch.</p>
+      <p>In Google <a href="https://www.google.com/maps/d/edit?hl=de&amp;mid=1kOgoNvpWlheLuv1ta6ZzqpscE50FzJY&amp;ll=46.84134214098505%2C8.541063200000032&amp;z=9" target="_blank" rel="noopener">My Maps</a>: Menü ⋮ bei der Karte → «In KML/KMZ exportieren» (ganze Karte, Häkchen bei «Als KML exportieren»). Die Datei hier wählen. KMZ geht auch.</p>
       <div class="row"><label class="file">KML-Datei wählen<input type="file" id="expFile" accept=".kml,.kmz,application/vnd.google-earth.kml+xml,application/vnd.google-earth.kmz"></label><span class="msg" id="expMsg">Noch keine Datei gewählt.</span></div>
       <div id="expRes" hidden>
         <div class="stats">
@@ -285,7 +286,7 @@ html.ios body.editing .head { flex-wrap: nowrap } html.ios body.editing .tool { 
       <p>Spalten wie bisher: Name, Adresse, Bear (Link zur Notiz).</p>
     </div>
     <div class="step">
-      <h3>3. In My Maps importieren</h3>
+      <h3>3. In <a href="https://www.google.com/maps/d/edit?hl=de&amp;mid=1kOgoNvpWlheLuv1ta6ZzqpscE50FzJY&amp;ll=46.84134214098505%2C8.541063200000032&amp;z=9" target="_blank" rel="noopener">My Maps</a> importieren</h3>
       <ol>
         <li>CSV in Google Drive sichern (in Safari klappt der direkte Upload nicht).</li>
         <li>In My Maps «Ebene hinzufügen» → «Importieren» → «Google Drive» → Datei wählen.</li>

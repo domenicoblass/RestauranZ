@@ -5638,8 +5638,8 @@
   "key": "graubundenrestozfurstenauandreascaminada",
   "name": "Graubünden: Rest. Oz, Fürstenau (Andreas Caminada)",
   "title": "Graubünden: Rest. Oz, Fürstenau (Andreas Caminada)",
-  "adresse": "Schlossgasse 77, 7414 Fürstenau",
-  "quelle": "text",
+  "adresse": "Schlossgass 77, 7414 Fürstenau",
+  "quelle": "bear",
   "tags": [
    "GASTRO",
    "GASTRO/Küche",
@@ -5653,7 +5653,7 @@
   "radar": false,
   "notiz": "Clip-Quelle:Andreas Caminada: Vegetarischer Zauber im neuen Restaurant Oz",
   "web": "https://www.andreascaminada.com/pageoz",
-  "geaendert": "2024-07-30"
+  "geaendert": "2026-12-02"
  },
  {
   "id": "79CA0936-0277-4CCF-B3FD-CBBA1F663BBA",
@@ -6189,26 +6189,6 @@
   "notiz": "Am Fusse der Sciora-Gruppe liegt das Bed&Breakfast Pontisella Stampa. Dass es gleich an der Strasse liegt, vergisst man im Inneren sofort. (Bild: Jürg Zimmermann)",
   "web": "http://www.pontisella-stampa.ch/",
   "geaendert": "2023-01-23"
- },
- {
-  "id": "B1E24569-8415-4AF2-A385-E090004EB208",
-  "key": "hotelsanktmartin",
-  "name": "Hotel Sankt Martin",
-  "title": "Hotel Sankt Martin",
-  "adresse": "Sankt Martin im Calfeisental, 7315 Vättis",
-  "quelle": "bear",
-  "tags": [
-   "GASTRO",
-   "Graubünden",
-   "Hotel",
-   "SCHWEIZ",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausflüge"
-  ],
-  "radar": false,
-  "notiz": "Das Genuss-Alphotel & Bergrestaurant mit 5 Alp-Sternen",
-  "web": "https://www.sanktmartin.online/fuenfsterne",
-  "geaendert": "2026-11-15"
  },
  {
   "id": "DDA22972-E057-446A-BD33-83E790053C70",
@@ -7754,8 +7734,8 @@
   "key": "luganoosteriadelcentrovegi",
   "name": "Lugano: Osteria del Centro (vegi!)",
   "title": "Lugano: Osteria del Centro (vegi!)",
-  "adresse": "Osteria del CentroVia Cantonale 50, 6949 Comano",
-  "quelle": "text",
+  "adresse": "Via Cantonale 50, 6949 Comano",
+  "quelle": "bear",
   "tags": [
    "GASTRO",
    "Radar",
@@ -7770,7 +7750,7 @@
   "radar": true,
   "notiz": "Es gibt sie auch im südlichsten Kanton, die jungen Wilden, in den Küchen. In Zürich sind sie laut und werden gehypt und überrannt (und verschwinden oft wieder so rasch, wie sie aufgetaucht sind). Die Ticinesi gehen das pragmatischer an. …",
   "web": "https://www.osteriadelcentro.ch/",
-  "geaendert": "2026-07-12"
+  "geaendert": "2026-12-02"
  },
  {
   "id": "F05B4F53-5831-4BE7-8930-A01C283CEB52",
@@ -8056,27 +8036,6 @@
   "notiz": "Im Greyerzbezirk wartet in Charmey dieses Schmuckstück für bis zu fünf Personen. Kurzferien kannst du hier aber nicht machen, Anreisetag ist grundsätzlich der Samstag.",
   "web": "",
   "geaendert": "2026-11-15"
- },
- {
-  "id": "F7BF316C-8B27-47A7-8CD9-D5A66FA06DF4",
-  "key": "maisonmanesse",
-  "name": "Maison Manesse",
-  "title": "Rest. Maison Manesse",
-  "adresse": "Maison Manesse Hopfenstrasse 2, 8003 Zürich Telefon",
-  "quelle": "text",
-  "tags": [
-   "GASTRO",
-   "Restaurant",
-   "SCHWEIZ",
-   "Stadt",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausgang",
-   "Zürich+"
-  ],
-  "radar": false,
-  "notiz": "|    -- <br> Maison Manesse Hopfenstrasse 2, 8003 Zürich Telefon: 044 462 01 01 (Auskunft Beat Karrer: Sehr teuer, aber sehr fein - braucht Zeit) <br> Lokal auf Karte <br> Super Food Hinter dem Maison Manesse stecken unter anderen die …",
-  "web": "http://eepurl.com/xmU_H",
-  "geaendert": "2026-03-15"
  },
  {
   "id": "9ED19CCD-74C0-47D9-9BD0-866AD0E301B1",
@@ -12549,6 +12508,26 @@
   "notiz": "Nicht einmal jeder Einheimische kennt dieses Lokal – und das kann man als Fehler bezeichnen. Über die paar Thai-Gerichte auf der Speisekarte sollte man hinwegschauen und lieber das bestellen, was aus dem Tandoor kommt, dem typisch …",
   "web": "https://www.restaurant-vulkan.ch/",
   "geaendert": "2026-11-15"
+ },
+ {
+  "id": "B1E24569-8415-4AF2-A385-E090004EB208",
+  "key": "vattiscalfeisentalhotelsanktmartin",
+  "name": "Vättis, Calfeisental: Hotel Sankt Martin",
+  "title": "Vättis, Calfeisental: Hotel Sankt Martin",
+  "adresse": "Sankt Martin, 7315 Vättis",
+  "quelle": "bear",
+  "tags": [
+   "GASTRO",
+   "Graubünden",
+   "Hotel",
+   "SCHWEIZ",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausflüge"
+  ],
+  "radar": false,
+  "notiz": "Das Genuss-Alphotel & Bergrestaurant mit 5 Alp-Sternen",
+  "web": "https://www.sanktmartin.online/fuenfsterne",
+  "geaendert": "2026-12-02"
  },
  {
   "id": "A723D176-91A2-43EE-B432-9DD2C68B0FD6",

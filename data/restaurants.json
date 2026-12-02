@@ -24,26 +24,6 @@
   "geaendert": "2026-12-01"
  },
  {
-  "id": "014B945D-67E7-4C1B-850A-ACD03030582E",
-  "key": "7schonewinterhideawaysfureineauszeitindenbergen",
-  "name": "7 schöne Winter-Hideaways für eine Auszeit in den Bergen",
-  "title": "7 schöne Winter-Hideaways für eine Auszeit in den Bergen",
-  "adresse": "Via Prau Cumin 11, 7189 Rueras",
-  "quelle": "text",
-  "tags": [
-   "GASTRO",
-   "Hotel",
-   "SCHWEIZ",
-   "UNTERWEGS",
-   "UNTERWEGS/Ausflüge",
-   "Winter"
-  ],
-  "radar": false,
-  "notiz": "Eine Auswahl an besonderen Zufluchtsorten und Refugien, die sich ideal zum Auftanken zu Jahresbeginn anbieten.",
-  "web": "https://grimsel.net/",
-  "geaendert": "2024-07-30"
- },
- {
   "id": "183ED312-174A-46E4-97F1-F787C30E9372",
   "key": "aaraucafesevilla",
   "name": "Aarau: Café Sevilla",
@@ -4446,12 +4426,12 @@
   "geaendert": "2024-07-30"
  },
  {
-  "id": "78EFB594-2CF0-4191-B7B0-272442ADE96C",
-  "key": "engadinhotelinlainbrail",
-  "name": "Engadin: Hotel In Lain, Brail",
-  "title": "Engadin: Hotel In Lain, Brail",
-  "adresse": "Crusch Plantaun 217, 7527 Brail",
-  "quelle": "bear",
+  "id": "151F772F-6B94-4BD8-89CB-BF7C6B294A00",
+  "key": "engadinhotelchesasalisbever",
+  "name": "Engadin: Hotel Chesa Salis, Bever",
+  "title": "Engadin: Hotel Chesa Salis, Bever",
+  "adresse": "Fuschigna 2, 7502 Bever-St.",
+  "quelle": "text",
   "tags": [
    "Engadin",
    "GASTRO",
@@ -4459,12 +4439,13 @@
    "Hotel",
    "SCHWEIZ",
    "UNTERWEGS",
-   "UNTERWEGS/Ausflüge"
+   "UNTERWEGS/Ausflüge",
+   "Winter"
   ],
   "radar": false,
-  "notiz": "Dario führt das Hotel, zusammen mit seiner Frau Tamara, die ebenfalls einige Jahre Hotelerfahrung mit sich bringt. Als Küchenchef und Inhaber träumt er seinen grossen Traum nicht nur, sondern lebt ihn auch. Nach der Kochlehre im …",
-  "web": "http://www.inlain.ch",
-  "geaendert": "2026-11-11"
+  "notiz": "Zu Besuch bei Schellenurslis reichem Onkel",
+  "web": "https://www.chesa-salis.ch/de/home",
+  "geaendert": "2026-12-02"
  },
  {
   "id": "04A12E6C-E670-4E47-8BA6-43D56BF4755B",
@@ -4489,12 +4470,12 @@
   "geaendert": "2026-11-11"
  },
  {
-  "id": "151F772F-6B94-4BD8-89CB-BF7C6B294A00",
-  "key": "engadinhotelchesasalisbever",
-  "name": "Engadin: Hotel «Chesa Salis», Bever",
-  "title": "Engadin: Hotel «Chesa Salis», Bever",
-  "adresse": "Fuschigna 2, 7502 Bever-St.",
-  "quelle": "text",
+  "id": "78EFB594-2CF0-4191-B7B0-272442ADE96C",
+  "key": "engadininlainhotelcadonaubrail",
+  "name": "Engadin: In Lain Hotel Cadonau, Brail",
+  "title": "Engadin: In Lain Hotel Cadonau, Brail",
+  "adresse": "Crusch Plantaun 217, 7527 Brail",
+  "quelle": "bear",
   "tags": [
    "Engadin",
    "GASTRO",
@@ -4502,13 +4483,12 @@
    "Hotel",
    "SCHWEIZ",
    "UNTERWEGS",
-   "UNTERWEGS/Ausflüge",
-   "Winter"
+   "UNTERWEGS/Ausflüge"
   ],
   "radar": false,
-  "notiz": "Zu Besuch bei Schellenurslis reichem Onkel",
-  "web": "https://www.chesa-salis.ch/de/home",
-  "geaendert": "2024-07-30"
+  "notiz": "Dario führt das Hotel, zusammen mit seiner Frau Tamara, die ebenfalls einige Jahre Hotelerfahrung mit sich bringt. Als Küchenchef und Inhaber träumt er seinen grossen Traum nicht nur, sondern lebt ihn auch. Nach der Kochlehre im …",
+  "web": "http://www.inlain.ch",
+  "geaendert": "2026-12-02"
  },
  {
   "id": "56B222C3-A4FE-404F-AADE-21D53E504E15",
@@ -7115,28 +7095,6 @@
   "geaendert": "2026-10-11"
  },
  {
-  "id": "C6182920-EDB3-43CB-BFEF-ED86BD9AE5EA",
-  "key": "landgasthofhotelhirschen",
-  "name": "Landgasthof & Hotel Hirschen",
-  "title": "Landgasthof & Hotel Hirschen",
-  "adresse": "Lü 46, 7534 Lü",
-  "quelle": "bear",
-  "tags": [
-   "GASTRO",
-   "GASTRO/Küche",
-   "GASTRO/Küche/Fondue",
-   "GASTRO/Küche/Gutbürgerlich",
-   "Graubünden",
-   "Hotel",
-   "Restaurant",
-   "SCHWEIZ"
-  ],
-  "radar": false,
-  "notiz": "Kleines, älteres Bündnerhaus mit 4 Zimmern (10 Betten), einfach eingerichtet, gemütliches Arvenholzrestaurant mit gedeckter Terrasse. Gutbürgerliche Küche, Apfelstrudel, Käsefondue; Bündner Spezialitäten auf Bestellung. Idealer …",
-  "web": "https://www.myswitzerland.com/de-ch/unterkuenfte/gasthof-hirschen-1/",
-  "geaendert": "2026-11-11"
- },
- {
   "id": "785B9FF6-E89A-4319-AC2A-17C8B6AA329A",
   "key": "landgasthofbarenutzenstorf",
   "name": "Landgasthof Bären Utzenstorf",
@@ -8944,6 +8902,31 @@
   "notiz": "Herzlich willkommen im Seerestaurant Key West",
   "web": "",
   "geaendert": "2026-11-11"
+ },
+ {
+  "id": "E588D0EB-D7EF-4A46-8B1D-F8BA6E636A15",
+  "key": "oberstammheimgasthofhirschen",
+  "name": "Oberstammheim: Gasthof Hirschen",
+  "title": "Oberstammheim: Gasthof Hirschen",
+  "adresse": "Steigstrasse 4, 8477 Oberstammheim",
+  "quelle": "text",
+  "tags": [
+   "Eglisau+",
+   "GASTRO",
+   "GASTRO/Küche",
+   "GASTRO/Küche/Gutbürgerlich",
+   "Restaurant",
+   "SCHWEIZ",
+   "SPORT/Wandern",
+   "Sport",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausflüge",
+   "Zürich+"
+  ],
+  "radar": false,
+  "notiz": "Der Gasthof zum Hirschen im Zürcher Weinland repräsentiert: optisch wie kulinarisch.",
+  "web": "",
+  "geaendert": "2026-12-02"
  },
  {
   "id": "1492E7E7-2AF0-4665-A91D-A0E1E455C06F",
@@ -12216,6 +12199,28 @@
   "notiz": "Das Haus ist von der Liebe fürs Detail geprägt. (Bild: Selina Feuerstein/PD)",
   "web": "",
   "geaendert": "2026-11-15"
+ },
+ {
+  "id": "C6182920-EDB3-43CB-BFEF-ED86BD9AE5EA",
+  "key": "valmustairhotelhirschenlu",
+  "name": "Val Müstair: Hotel Hirschen, Lü",
+  "title": "Val Müstair: Hotel Hirschen, Lü",
+  "adresse": "Via da Lü 46, 7534 Lü",
+  "quelle": "bear",
+  "tags": [
+   "GASTRO",
+   "GASTRO/Küche",
+   "GASTRO/Küche/Fondue",
+   "GASTRO/Küche/Gutbürgerlich",
+   "Graubünden",
+   "Hotel",
+   "Restaurant",
+   "SCHWEIZ"
+  ],
+  "radar": false,
+  "notiz": "Kleines, älteres Bündnerhaus mit 4 Zimmern (10 Betten), einfach eingerichtet, gemütliches Arvenholzrestaurant mit gedeckter Terrasse. Gutbürgerliche Küche, Apfelstrudel, Käsefondue; Bündner Spezialitäten auf Bestellung. Idealer …",
+  "web": "https://www.myswitzerland.com/de-ch/unterkuenfte/gasthof-hirschen-1/",
+  "geaendert": "2026-12-02"
  },
  {
   "id": "ED4F44C3-56CA-4868-AA0A-4CE215BE5CB7",

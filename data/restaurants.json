@@ -2817,7 +2817,7 @@
   "key": "burgenstock",
   "name": "Bürgenstock",
   "title": "Bürgenstock",
-  "adresse": "Bürgenstock Resort Lake Lucerne, 6363 Obbürgen",
+  "adresse": "Bürgenstockstrasse, 6373 Ennetbürgen",
   "quelle": "bear",
   "tags": [
    "GASTRO",
@@ -2830,7 +2830,7 @@
   "radar": false,
   "notiz": "Die legendäre Hotelstadt auf dem Bürgenstock ist wiedereröffnet – sie bleibt ein magischer Ort, den man unbedingt besuchen sollte.",
   "web": "",
-  "geaendert": "2026-11-11"
+  "geaendert": "2026-12-03"
  },
  {
   "id": "51772A7F-2309-4154-B116-27C61F78DD91",
@@ -4430,8 +4430,8 @@
   "key": "engadinhotelchesasalisbever",
   "name": "Engadin: Hotel Chesa Salis, Bever",
   "title": "Engadin: Hotel Chesa Salis, Bever",
-  "adresse": "Fuschigna 2, 7502 Bever-St.",
-  "quelle": "text",
+  "adresse": "Fuschigna 2, 7502 Bever",
+  "quelle": "bear",
   "tags": [
    "Engadin",
    "GASTRO",
@@ -4445,7 +4445,7 @@
   "radar": false,
   "notiz": "Zu Besuch bei Schellenurslis reichem Onkel",
   "web": "https://www.chesa-salis.ch/de/home",
-  "geaendert": "2026-12-02"
+  "geaendert": "2026-12-03"
  },
  {
   "id": "04A12E6C-E670-4E47-8BA6-43D56BF4755B",
@@ -4488,7 +4488,7 @@
   "radar": false,
   "notiz": "Dario führt das Hotel, zusammen mit seiner Frau Tamara, die ebenfalls einige Jahre Hotelerfahrung mit sich bringt. Als Küchenchef und Inhaber träumt er seinen grossen Traum nicht nur, sondern lebt ihn auch. Nach der Kochlehre im …",
   "web": "http://www.inlain.ch",
-  "geaendert": "2026-12-02"
+  "geaendert": "2026-12-03"
  },
  {
   "id": "56B222C3-A4FE-404F-AADE-21D53E504E15",
@@ -8305,7 +8305,7 @@
   "radar": false,
   "notiz": "Manch alteingesessener Quartierbewohner atmet auf: Aus Oerlikons «Metzgerhalle» ist nach fast zweijähriger baubedingter Pause kein Trendlokal geworden. Es knüpft aufgefrischt an alte Zeiten an.",
   "web": "",
-  "geaendert": "2026-03-15"
+  "geaendert": "2026-12-03"
  },
  {
   "id": "934F5605-0AB9-4CEF-AA3D-BF22F5DCCC99",
@@ -10355,9 +10355,9 @@
    "Zürich+"
   ],
   "radar": true,
-  "notiz": "Im Untergeschoss der Weinhandlung Südhang gibt es einfache Küche mit währschaften Zutaten, die rundum zufrieden macht. Und natürlich den passenden Tropfen dazu.",
+  "notiz": "Restaurant SATT im Südhang Studio Sternen Oerlikon Wallisellenstrasse 6 8050 Zürich",
   "web": "https://restaurant-satt.ch/",
-  "geaendert": "2026-02-08"
+  "geaendert": "2026-12-03"
  },
  {
   "id": "89717E55-1C39-4B75-95A5-A5547B2E30A5",
@@ -11649,6 +11649,28 @@
   "notiz": "Man nehme einen ausrangierten Bahnwagen, einen ehemaligen Hotelmitarbeiter von den Malediven sowie einen Thaiboxer aus Thailand… und schwupps, hat Oerlikon einen neuen Lieblingsort für die Mittagspause.",
   "web": "https://www.thaibogie.ch/",
   "geaendert": "2026-11-09"
+ },
+ {
+  "id": "8B9538AF-E3D8-4301-BC8E-1AAE01135990",
+  "key": "thalwilrestalex",
+  "name": "Thalwil: Rest. Alex",
+  "title": "Thalwil: Rest. Alex",
+  "adresse": "Seestrasse 182, 8800 Thalwil",
+  "quelle": "text",
+  "tags": [
+   "GASTRO",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "Stadt",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Kocht Mediterranes am Zürichsee: Küchenchef Luigi de Gregorio im Restaurant des Hotels Alex.",
+  "web": "https://alexlakezurich.com/",
+  "geaendert": "2026-12-03"
  },
  {
   "id": "BC31E149-F674-4D53-BB33-291A27A994D9",

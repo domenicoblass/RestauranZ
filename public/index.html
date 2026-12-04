@@ -295,14 +295,14 @@ html.ios body.editing .head { flex-wrap: nowrap } html.ios body.editing .tool { 
         <button type="button" class="primary" id="expDlMiss" disabled>Nur fehlende</button>
         <button type="button" id="expDlAll">Alle Lokale</button>
       </div>
-      <p>Spalten wie bisher: Name, Adresse, Bear (Link zur Notiz).</p>
+      <p>Spalten: Name, Adresse, Latitude, Longitude (Koordinaten), Bear (Link zur Notiz).</p>
     </div>
     <div class="step">
       <h3>3. In <a href="https://www.google.com/maps/d/edit?hl=de&amp;mid=1kOgoNvpWlheLuv1ta6ZzqpscE50FzJY&amp;ll=46.84134214098505%2C8.541063200000032&amp;z=9" target="_blank" rel="noopener">My Maps</a> importieren</h3>
       <ol>
         <li>CSV in Google Drive sichern (in Safari klappt der direkte Upload nicht).</li>
         <li>In My Maps «Ebene hinzufügen» → «Importieren» → «Google Drive» → Datei wählen.</li>
-        <li>Ortsspalte «Adresse», Titelspalte «Name».</li>
+        <li>Als Position «Latitude» und «Longitude» ankreuzen (nicht «Adresse»), Titelspalte «Name».</li>
       </ol>
       <p>Für einen Neustart die alte Ebene löschen und «Alle Lokale» importieren.</p>
     </div>
@@ -876,7 +876,7 @@ $("q").addEventListener("input", () => { clearTimeout(qTimer); qTimer = setTimeo
 $("reset").onclick = () => { selected.clear(); store.set("guide.tags", []); $("q").value = ""; store.set("guide.q", ""); render(true); };
 
 // ---------- Export für Google My Maps ----------
-// KML der bestehenden Karte einlesen, mit den Einträgen abgleichen und CSV (Name, Adresse, Bear) erstellen
+// KML der bestehenden Karte einlesen, mit den Einträgen abgleichen und CSV (Name, Adresse, Latitude, Longitude, Bear) erstellen
 const BEAR_LINK = "https://domenicoblass.github.io/bear-link/?t=";
 const GENERIC = /^(rest|restaurant|ristorante|grotto|osteria|hotel|cafe|bar|bistro|gasthaus|gasthof|trattoria|pizzeria)$/;
 // «Ort: Rest. Name» → «name»; Ortsvorsatz zuerst weg, dann allgemeine Wörter
@@ -979,8 +979,9 @@ const csvAdresse = a => { a = String(a || "").replace(/[\u200b\u00ad]/g, "").rep
   return a && /(^|,\s*)(CH-)?\d{4}\s+\S/.test(a) && !/(Schweiz|Suisse|Svizzera|Switzerland|Italien|Deutschland|Österreich)\b/i.test(a) ? a + ", Schweiz" : a; };
 function toCsv(items) {
   // Kopfzeile ohne Anführungszeichen und ohne BOM, sonst lehnt My Maps die Spalten ab
-  const rows = ["Name,Adresse,Bear"];
-  for (const d of items) rows.push([d.name, csvAdresse(d.adresse), BEAR_LINK + encodeURIComponent(d.title || d.name)].map(csvCell).join(","));
+  // Latitude/Longitude: Koordinaten aus swisstopo bzw. OpenStreetMap; in My Maps als Position wählen, dann muss Google nichts suchen
+  const rows = ["Name,Adresse,Latitude,Longitude,Bear"];
+  for (const d of items) rows.push([d.name, csvAdresse(d.adresse), d.lat ?? "", d.lon ?? "", BEAR_LINK + encodeURIComponent(d.title || d.name)].map(csvCell).join(","));
   return rows.join("\r\n") + "\r\n";
 }
 async function saveCsv(items, fname) {

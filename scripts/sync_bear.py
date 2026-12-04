@@ -17,7 +17,8 @@ def cleanMd(s):
     s = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", s)
     s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
     return re.sub(r"[*_~`]+", "", s).replace("&amp;", "&")
-ADDR = re.compile(r"([A-ZÄÖÜ][A-Za-zÄÖÜäöüéèàâç.'\- ]{1,40}?\s\d{1,4}[a-zA-Z]?)\s*,\s*(?:CH-)?(\d{4})\s+([A-ZÄÖÜ][a-zäöüéè]+(?:[ \-][A-ZÄÖÜ]?[a-zäöüéè.]+)?)")
+ADDR = re.compile(r"([A-ZÄÖÜ][A-Za-zÄÖÜäöüéèàâç.'\- ]{1,40}?\s\d{1,4}[a-zA-Z]?)\s*,\s*(?:CH-)?(\d{4})\s+((?:St\.\s?)?[A-ZÄÖÜ][a-zäöüéè]+(?:[ \-](?!Tel\b|Telefon\b|Fax\b)(?:St\.\s?)?[A-ZÄÖÜ]?[a-zäöüéè]+)?)")
+# Ort: ein oder zwei Wörter, «St.» nur zusammen mit dem folgenden Namen (Bever-St. Moritz), kein Satzpunkt und kein «Tel.» danach
 ADDR_LINE = re.compile(r"^\s*📍\s*Adresse:\s*(.+?)\s*$", re.M)
 def findAddress(raw):
     explicit = ADDR_LINE.findall(cleanMd(raw))

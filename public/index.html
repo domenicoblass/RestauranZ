@@ -974,10 +974,13 @@ function compareKml(items, marks) {
   return { found, only: marks.filter((m, i) => !isKnown(m, i)) };
 }
 const csvCell = v => { v = String(v ?? ""); return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+// Schweizer Adressen (4-stellige PLZ) mit «, Schweiz» ergänzen: sonst findet Google kleine Orte wie Brail nicht sicher
+const csvAdresse = a => { a = String(a || "").trim();
+  return a && /(^|,\s*)(CH-)?\d{4}\s+\S/.test(a) && !/(Schweiz|Suisse|Svizzera|Switzerland|Italien|Deutschland|Österreich)\b/i.test(a) ? a + ", Schweiz" : a; };
 function toCsv(items) {
   // Kopfzeile ohne Anführungszeichen und ohne BOM, sonst lehnt My Maps die Spalten ab
   const rows = ["Name,Adresse,Bear"];
-  for (const d of items) rows.push([d.name, d.adresse, BEAR_LINK + encodeURIComponent(d.title || d.name)].map(csvCell).join(","));
+  for (const d of items) rows.push([d.name, csvAdresse(d.adresse), BEAR_LINK + encodeURIComponent(d.title || d.name)].map(csvCell).join(","));
   return rows.join("\r\n") + "\r\n";
 }
 async function saveCsv(items, fname) {

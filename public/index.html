@@ -975,7 +975,7 @@ function compareKml(items, marks) {
 }
 const csvCell = v => { v = String(v ?? ""); return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
 // Schweizer Adressen (4-stellige PLZ) mit «, Schweiz» ergänzen: sonst findet Google kleine Orte wie Brail nicht sicher
-const csvAdresse = a => { a = String(a || "").trim();
+const csvAdresse = a => { a = String(a || "").replace(/[\u200b\u00ad]/g, "").replace(/[\u00a0\u2009\u202f]/g, " ").trim();
   return a && /(^|,\s*)(CH-)?\d{4}\s+\S/.test(a) && !/(Schweiz|Suisse|Svizzera|Switzerland|Italien|Deutschland|Österreich)\b/i.test(a) ? a + ", Schweiz" : a; };
 function toCsv(items) {
   // Kopfzeile ohne Anführungszeichen und ohne BOM, sonst lehnt My Maps die Spalten ab

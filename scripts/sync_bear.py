@@ -21,8 +21,9 @@ ADDR = re.compile(r"([A-ZÄÖÜ][A-Za-zÄÖÜäöüéèàâç.'\- ]{1,40}?\s\d{1
 # Ort: ein oder zwei Wörter, «St.» nur zusammen mit dem folgenden Namen (Bever-St. Moritz), kein Satzpunkt und kein «Tel.» danach
 ADDR_LINE = re.compile(r"^\s*📍\s*Adresse:\s*(.+?)\s*$", re.M)
 def findAddress(raw):
+    raw = re.sub(r"[\u200b\u00ad]", "", re.sub(r"[\u00a0\u2009\u202f]", " ", raw))   # unsichtbare Sonderzeichen stören Google
     explicit = ADDR_LINE.findall(cleanMd(raw))
-    if explicit: return re.sub(r"[\u00a0\u2009\u202f\u200b\u00ad]", lambda m: "" if m.group() in "\u200b\u00ad" else " ", explicit[-1]).strip(), "bear"        # ausdrücklich gesetzte Adresse (letzte gilt)
+    if explicit: return explicit[-1].strip(), "bear"        # ausdrücklich gesetzte Adresse (letzte gilt)
     counts, last = {}, ""
     for m in ADDR.finditer(cleanMd(raw)):
         a = f"{m.group(1).strip()}, {m.group(2)} {m.group(3).strip()}"

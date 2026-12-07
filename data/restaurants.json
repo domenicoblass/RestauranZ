@@ -1250,6 +1250,28 @@
   "geaendert": "2026-11-11"
  },
  {
+  "id": "F2347BB8-701A-418F-88B7-9B8BAE8C7154",
+  "key": "barlatebloomers",
+  "name": "Bar Late Bloomers",
+  "title": "Bar Late Bloomers",
+  "adresse": "Dienerstrasse 20, 8004 Zürich",
+  "quelle": "bear",
+  "tags": [
+   "Bar",
+   "GASTRO",
+   "Radar",
+   "SCHWEIZ",
+   "Stadt",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Der Nachtfalter will sich nicht immer mit Standarddrinks begnügen und landet im «Late Bloomers» im Zürcher Langstrassenquartier. Hier gibt es wahrhaftig überraschende Kreationen zu kosten.",
+  "web": "https://latebloomersthebar.com/",
+  "geaendert": "2026-12-07"
+ },
+ {
   "id": "CFAB3C52-D1BF-4227-817A-5A3168B68354",
   "key": "barmilieuzurich",
   "name": "Bar Milieu Zürich",
@@ -2814,9 +2836,9 @@
  },
  {
   "id": "91CE4C16-3055-46D7-B224-85189CA574DB",
-  "key": "burgenstock",
-  "name": "Bürgenstock",
-  "title": "Bürgenstock",
+  "key": "burgenstockresortennetburgen",
+  "name": "Bürgenstock Resort, Ennetbürgen",
+  "title": "Bürgenstock Resort, Ennetbürgen",
   "adresse": "Bürgenstockstrasse, 6373 Ennetbürgen",
   "quelle": "bear",
   "tags": [
@@ -4318,6 +4340,27 @@
   "geaendert": "2024-10-12"
  },
  {
+  "id": "F4B62CFE-E6A2-495D-8AF6-4C688FA7FE55",
+  "key": "embrachrestsiam",
+  "name": "Embrach: Rest. Siam",
+  "title": "Embrach: Rest. Siam",
+  "adresse": "Dorfstrasse 24, 8424 Embrach",
+  "quelle": "text",
+  "tags": [
+   "Eglisau+",
+   "GASTRO",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang"
+  ],
+  "radar": true,
+  "notiz": "Thai-Küche im Zürcher Unterland: Neues Restaurant Siam Embrach überzeugt.",
+  "web": "https://www.siam-embrach.ch/startpage",
+  "geaendert": "2026-12-07"
+ },
+ {
   "id": "713B17A4-65AE-487C-8F56-05B5EF7621E9",
   "key": "emmentalhotellandgasthofkemmeribodenbad",
   "name": "Emmental: Hotel Landgasthof Kemmeriboden-Bad",
@@ -4427,10 +4470,10 @@
  },
  {
   "id": "151F772F-6B94-4BD8-89CB-BF7C6B294A00",
-  "key": "engadinhotelchesasalisbever",
-  "name": "Engadin: Hotel Chesa Salis, Bever",
-  "title": "Engadin: Hotel Chesa Salis, Bever",
-  "adresse": "Fuschigna 2, 7502 Bever",
+  "key": "engadinhotelchesasalisbeverstmoritz",
+  "name": "Engadin: Hotel Chesa Salis, Bever-St. Moritz",
+  "title": "Engadin: Hotel Chesa Salis, Bever-St. Moritz",
+  "adresse": "Fuschigna 2, 7502 Bever-St. Moritz",
   "quelle": "bear",
   "tags": [
    "Engadin",
@@ -4443,7 +4486,7 @@
    "Winter"
   ],
   "radar": false,
-  "notiz": "Zu Besuch bei Schellenurslis reichem Onkel",
+  "notiz": "Das «Chesa Salis» in Bever, 1590 als Bauernhaus errichtet, wurde 1877 in eine herrschaftliche Villa umgebaut. Heute ist es ein feines, vom Besitzerehepaar Degiacomi familiär geführtes Hotel.",
   "web": "https://www.chesa-salis.ch/de/home",
   "geaendert": "2026-12-03"
  },
@@ -4474,7 +4517,7 @@
   "key": "engadininlainhotelcadonaubrail",
   "name": "Engadin: In Lain Hotel Cadonau, Brail",
   "title": "Engadin: In Lain Hotel Cadonau, Brail",
-  "adresse": "Crusch Plantaun 217, 7527 Brail",
+  "adresse": "Crusch Plantaun 217, 7527 Brail GR",
   "quelle": "bear",
   "tags": [
    "Engadin",
@@ -4857,6 +4900,28 @@
   "notiz": "Home| Über uns| Galerie| Essen und Geniessen| Trinken mit Stil| Anfahrt| Kontakt",
   "web": "http://www.fleischamchnoche.ch/",
   "geaendert": "2026-11-09"
+ },
+ {
+  "id": "9BE86A65-1357-4BA0-8840-32E3EF72E6AA",
+  "key": "floreaimparkhyatt",
+  "name": "Florea (im Park Hyatt)",
+  "title": "Rest. Florea (im Park Hyatt)",
+  "adresse": "Beethovenstrasse 21, 8002 Zürich",
+  "quelle": "text",
+  "tags": [
+   "GASTRO",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "Stadt",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Das neue Outlet im Zürcher Hotel «Park Hyatt» nennt sich «Florea» und wartet mit allerlei Marketingbegriffen auf. Auf der Website stehen Schlagworte wie Saison, Region, Verbundenheit zwischen Erde und Erzeuger und mehr. Interessanter …",
+  "web": "https://floreazurich.ch/de/",
+  "geaendert": "2026-12-07"
  },
  {
   "id": "E60ABFCF-AB76-4618-973E-7AF7F742A8CC",
@@ -5638,7 +5703,7 @@
   "key": "graubundenrestozfurstenauandreascaminada",
   "name": "Graubünden: Rest. Oz, Fürstenau (Andreas Caminada)",
   "title": "Graubünden: Rest. Oz, Fürstenau (Andreas Caminada)",
-  "adresse": "Schlossgass 77, 7414 Fürstenau",
+  "adresse": "Obergass 2, 7414 Fürstenau",
   "quelle": "bear",
   "tags": [
    "GASTRO",
@@ -5651,9 +5716,9 @@
    "UNTERWEGS/Ausflüge"
   ],
   "radar": false,
-  "notiz": "Clip-Quelle:Andreas Caminada: Vegetarischer Zauber im neuen Restaurant Oz",
+  "notiz": "Nach «Schloss Schauenstein» und «Casa Caminada» eröffnet Andreas Caminada mit dem «Oz» sein drittes Restaurant, in welchem Gemüse aus eigenem Anbau die Hauptrolle spielt.",
   "web": "https://www.andreascaminada.com/pageoz",
-  "geaendert": "2026-12-02"
+  "geaendert": "2026-12-07"
  },
  {
   "id": "79CA0936-0277-4CCF-B3FD-CBBA1F663BBA",
@@ -8839,7 +8904,7 @@
   "radar": false,
   "notiz": "Kolumne / von Walter Bernet /  24.11.2016, 12:00 Uhr",
   "web": "http://frohe-aussicht-oberrieden.ch/",
-  "geaendert": "2026-03-15"
+  "geaendert": "2026-12-04"
  },
  {
   "id": "0FBAF1D2-8DCC-4BA7-8388-0ACD28E1E7C7",
@@ -9463,7 +9528,7 @@
   "radar": true,
   "notiz": "Die Bar «De Tapas» gehört zu den Geheimtipps in Winterthur: In diesem Lokal fliessen die Kräfte des Südens zusammen.",
   "web": "https://www.detapas.ch/",
-  "geaendert": "2025-12-31"
+  "geaendert": "2026-12-04"
  },
  {
   "id": "378A3C94-1407-4539-9D98-5CA5FC775C7C",

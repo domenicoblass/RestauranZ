@@ -3590,6 +3590,29 @@
   "geaendert": "2026-11-11"
  },
  {
+  "id": "E4602605-37EA-484F-A9E0-81AF1BA47C89",
+  "key": "kesselhausinchamfleischvomgrillundknusprigepommesfrites",
+  "name": "Cham: Rest. Kesselhaus",
+  "title": "Restaurant Kesselhaus in Cham: Fleisch vom Grill und knusprige Pommes frites",
+  "adresse": "Papieri-Platz 3, 6330 Cham",
+  "quelle": "bear",
+  "tags": [
+   "Aktualisieren",
+   "GASTRO",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "Stadt",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Mit meinem Erscheinen hatte wohl niemand mehr gerechnet, kurz vor 13 Uhr, und das trotz Reservierung. Am Eingang des zu diesem Zeitpunkt gut gefüllten Restaurants blieb ich eine ganze Weile stehen, bis endlich aus einer Ecke des …",
+  "web": "",
+  "geaendert": "2026-12-20"
+ },
+ {
   "id": "30374186-1B07-4991-8DB2-3E2BD3298B30",
   "key": "char",
   "name": "Char",
@@ -8707,6 +8730,29 @@
   "notiz": "Bei uns finden Sie exotisches Essen aus Sri Lanka. Lassen Sie sich von unserer Küche faszinieren und verbringen sie einen gemütlichen Mittag oder Abend in unserem Restaurant an der Kanonengasse 29 in Zürich.",
   "web": "https://neela.ch/",
   "geaendert": "2026-03-15"
+ },
+ {
+  "id": "3711E517-1895-455B-9C55-DF31AC8B6486",
+  "key": "neri",
+  "name": "Neri",
+  "title": "Rest. Neri",
+  "adresse": "Nordstrasse 180, 8037 Zürich",
+  "quelle": "text",
+  "tags": [
+   "Aktualisieren",
+   "GASTRO",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "Stadt",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Wandel prägt das Zürcher Gastgewerbe. Doch Abschiede können Raum für Neues schaffen, wie das «Neri» in Wipkingen zeigt.",
+  "web": "https://www.neri-cantina.ch",
+  "geaendert": "2026-12-20"
  },
  {
   "id": "28CC83C1-7209-42A5-9DA7-9CA72B2DDDFB",

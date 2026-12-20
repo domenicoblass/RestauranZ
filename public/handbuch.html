@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RestauranZ – Handbuch</title>
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root {
+  --bg: #f3f5f8; --surface: #fff; --fg: #16202c; --muted: #5b6878; --line: #d9dfe7; --accent: #0b5cad; --accent-soft: #e2edf8;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f151c; --surface: #17202a; --fg: #e6ebf1; --muted: #9aa7b6; --line: #2a3644; --accent: #5aa6f0; --accent-soft: #1b2d42; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #0f151c; --surface: #17202a; --fg: #e6ebf1; --muted: #9aa7b6; --line: #2a3644; --accent: #5aa6f0; --accent-soft: #1b2d42; color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 var(--font) }
+.wrap { max-width: 720px; margin: 0 auto; padding: calc(20px + env(safe-area-inset-top)) 16px 48px; display: grid; gap: 22px }
+header { display: flex; gap: 12px; align-items: center }
+header img { width: 44px; height: 44px; border-radius: 10px }
+h1 { margin: 0; font: 700 32px/1 var(--display); flex: 1 }
+a { color: var(--accent) }
+.back { font-weight: 600; text-decoration: none; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--fg) }
+.stand { margin: 0; color: var(--muted); font-size: 14px }
+h2 { margin: 0 0 6px; font: 700 22px/1.1 var(--display) }
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px }
+.tag { font: 600 11px/1 var(--font); letter-spacing: .06em; text-transform: uppercase; padding: 3px 6px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; vertical-align: 2px }
+code { font-size: 14px }
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px; position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 8px 0 }
+nav.toc a { font-weight: 600; text-decoration: none; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--fg); font-size: 15px }
+section { scroll-margin-top: 64px }
+h3 { margin: 14px 0 4px; font: 700 18px/1.2 var(--display); letter-spacing: .01em }
+h3:first-of-type { margin-top: 4px }
+ol { margin: 0; padding-left: 22px; display: grid; gap: 6px }
+dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px }
+dt { font-weight: 700 } dd { margin: 0 }
+@media (max-width: 560px) { dl { grid-template-columns: 1fr; gap: 2px } dd { margin-bottom: 8px } }
+p { margin: 0 0 6px }
+.hint { color: var(--muted); font-size: 14px }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="/apple-touch-icon.png" alt="">
+    <h1>ℹ️ Handbuch</h1>
+    <a class="back" href="/">Zur Karte</a>
+  </header>
+  <p class="stand" id="stand">Regeln, Abläufe und Begriffe von RestauranZ, kurz zusammengefasst. Wird bei jeder Änderung nachgeführt (Stand: 20. Dezember 2026).</p>
+
+  <nav class="toc" aria-label="Inhalt">
+    <a href="#quellen">🚰 Quellen</a>
+    <a href="#aufbau">🏛️ Aufbau</a>
+    <a href="#ablaeufe">🔄 Abläufe</a>
+    <a href="#regeln">📐 Regeln</a>
+    <a href="#begriffe">🎓 Begriffe</a>
+  </nav>
+
+  <!-- Bei jeder Änderung an App, Daten oder Abläufen hier nachführen (und das Datum oben anpassen). -->
+
+  <section id="quellen">
+    <h2>🚰 Quellen</h2>
+    <ul>
+      <li><b>Bear</b> ist die einzige Quelle für die Lokale. Gelesen wird Bear auf dem Mac <b>airdb-local</b> (über Claude). Änderungen auf iPhone, iPad oder anderen Macs zählen erst, wenn Bear auf airdb-local sie über iCloud erhalten hat.</li>
+      <li><b>Aufgenommen</b> werden alle Notizen mit <code>#GASTRO</code> und einem Orts-Tag (<code>#Zürich+</code>, <code>#Eglisau+</code>, <code>#Lachen+</code>, <code>#Grono</code>, <code>#Locarnese</code>, <code>#Ticino+</code>, <code>#Sopraceneri</code>, <code>#Sottoceneri</code>) oder mit <code>#SCHWEIZ</code>. Nicht dabei: Papierkorb, Archiv und Sammelartikel (<code>#GASTRO/Sammlung</code>).</li>
+      <li><b>Adresse:</b> Die Zeile <code>📍 Adresse: Strasse Nr, PLZ Ort</code> in der Notiz hat Vorrang (bei mehreren gilt die letzte). Fehlt sie, nimmt der Abgleich die häufigste Adresse aus dem Notiztext.</li>
+      <li><b>Koordinaten:</b> swisstopo, im Ausland OpenStreetMap (Nominatim). Sie werden beim Veröffentlichen auf Vercel gesucht und zwischengespeichert.</li>
+      <li><b>Kartenmaterial:</b> Strassenkarte von OpenStreetMap, Landeskarte und Luftbild von swisstopo.</li>
+      <li><b>Adressvorschläge</b> in der App kommen aus OpenStreetMap; «Suchen» öffnet Google Maps.</li>
+      <li><b>Gemeinsamer Speicher</b> (Upstash Redis über Vercel): übernommene Adressen und ausgeblendete Einträge, damit alle Geräte dasselbe sehen, bis Bear sie beim nächsten Abgleich mitbringt.</li>
+      <li><b>Google My Maps:</b> deine bestehende Karte. Ihr KML dient im Export nur zum Vergleich.</li>
+      <li><b>Alter Guide</b> (Artifact «Restaurant-Radar Zürich»): Umbenennungen und ausgeblendete Einträge von dort sind übernommen. Er bleibt als Archiv.</li>
+    </ul>
+  </section>
+
+  <section id="aufbau">
+    <h2>🏛️ Aufbau</h2>
+    <h3>Kopf</h3>
+    <ul>
+      <li>Logo und Titel, rechts die Knöpfe <b>Adressen</b> (Bearbeiten-Ansicht), <b>Export</b> (für My Maps), <b>Änderungen</b> (Verlauf) und <b>ℹ️</b> (dieses Handbuch).</li>
+    </ul>
+    <h3>Hauptleiste</h3>
+    <ul>
+      <li><b>★ Radar</b> und <b>🎯 Ziel</b> schalten Favoriten bzw. Ziele ein und aus.</li>
+      <li><b>Alle</b> setzt Ort, Küche und Typ zurück.</li>
+      <li><b>📍 Ort</b> (mit Wappen), <b>🥘 Küche</b> (mit Flaggen) und <b>🍽️ Typ</b> klappen ihre Auswahl darunter auf. Pro Gruppe gilt eine Wahl, nochmals tippen hebt sie auf.</li>
+      <li><b>Google</b> ganz rechts öffnet deine Karte in Google My Maps.</li>
+      <li>Auf dem Handy in zwei Reihen: oben Radar, Ziel, Alle, Google, unten Ort, Küche, Typ.</li>
+    </ul>
+    <h3>Liste</h3>
+    <ul>
+      <li>Suche nach Name, Ort oder Stichwort, darunter <b>Weitere Tags</b> (Region, Ausstattung und übrige Tags), Zähler und «Filter löschen».</li>
+      <li>Radar-Lokale stehen oben und sind mit ★ markiert.</li>
+    </ul>
+    <h3>Karte</h3>
+    <ul>
+      <li>Radar-Lokale als grosse orange Punkte, die übrigen klein und grau.</li>
+      <li>Oben rechts die Kartenwahl (Strassenkarte, Landeskarte, Luftbild), oben in der Mitte «Im Kartenausschnitt suchen».</li>
+      <li>Ein Punkt öffnet ein Fenster mit Bear, Apple Karten, Google Maps und Website, dazu «Ist eine Sammlung» und «Löschen». Lokale ohne Adresse zeigen dort das Adressformular.</li>
+    </ul>
+    <h3>Adressen (Bearbeiten-Ansicht)</h3>
+    <ul>
+      <li>Reiter <b>Ohne Adresse</b>, <b>Nicht auf der Karte</b> und <b>Alle</b>.</li>
+      <li>Pro Eintrag: Vorschläge, Suchen, Prüfen, Übernehmen, Notiz anzeigen, In Bear öffnen.</li>
+      <li>Unten erscheint die Leiste <b>An Bear senden</b>, sobald Adressen bereitliegen.</li>
+    </ul>
+    <h3>Export</h3>
+    <ul>
+      <li>KML oder KMZ aus My Maps wählen, die App zeigt: schon auf My Maps, fehlen dort, nur auf My Maps.</li>
+      <li>CSV «Nur fehlende» oder «Alle Lokale», auf Wunsch nur die aktuelle Auswahl. Spalten: Name, Adresse, Bear, Latitude, Longitude.</li>
+    </ul>
+    <h3>Technik</h3>
+    <ul>
+      <li>Privates GitHub-Repository <code>domenicoblass/RestauranZ</code>, Vercel veröffentlicht jeden Stand von <code>main</code> auf restauranz.vercel.app.</li>
+      <li>Ganze Seite passwortgeschützt (Vercel-Variable <code>RESTAURANZ_PASSWORD</code>), jedes Gerät bleibt ein Jahr angemeldet.</li>
+      <li>Dateien: <code>data/restaurants.json</code> (aus Bear), <code>data/anpassungen.json</code> (alter Guide), <code>data/geocache.json</code> (Koordinaten), <code>scripts/sync_bear.py</code> (Abgleich), <code>scripts/build.mjs</code> (Koordinaten beim Veröffentlichen), <code>api/state.js</code> (gemeinsamer Speicher), <code>public/aenderungen.html</code> und <code>public/handbuch.html</code>.</li>
+    </ul>
+  </section>
+
+  <section id="ablaeufe">
+    <h2>🔄 Abläufe</h2>
+    <h3>RestauranZ aktualisieren (Abgleich mit Bear)</h3>
+    <ol>
+      <li>Bear auf airdb-local öffnen und über iCloud synchronisieren lassen.</li>
+      <li>Claude sagen: «RestauranZ aktualisieren».</li>
+      <li>Claude sucht Notizen mit <code>#RestauranZ/Eingang</code>, schreibt jede Adresse als 📍-Zeile in die richtige Notiz und legt die Eingangsnotiz in den Papierkorb.</li>
+      <li>Claude liest alle <code>#GASTRO</code>-Notizen, erzeugt die Daten neu und speichert sie auf <code>main</code>. Vercel sucht Koordinaten und veröffentlicht.</li>
+      <li>Claude trägt neue, umbenannte und entfernte Lokale unter «Änderungen» ein.</li>
+    </ol>
+    <h3>Neues Lokal erfassen</h3>
+    <ol>
+      <li>In Bear eine Notiz anlegen, Titel z. B. «Rest. Name».</li>
+      <li>Tags: <code>#GASTRO</code> und ein Orts-Tag (oder <code>#SCHWEIZ</code>), dazu nach Wunsch <code>#Radar</code>, <code>#GASTRO/Küche/…</code> und ein Typ wie <code>#Restaurant</code>, <code>#Bar</code>, <code>#Café</code>.</li>
+      <li>Am besten gleich eine Zeile <code>📍 Adresse: …</code> einfügen.</li>
+      <li>Beim nächsten Abgleich erscheint das Lokal in der App.</li>
+    </ol>
+    <h3>Adresse in der App ergänzen</h3>
+    <ol>
+      <li>«Adressen» öffnen oder in der Karte auf das Lokal tippen.</li>
+      <li>Adresse über «Vorschläge» wählen oder eintippen, mit «Prüfen» auf der Karte kontrollieren, dann «Übernehmen». Sie gilt sofort auf allen Geräten.</li>
+      <li>«An Bear senden» schickt alle bereitliegenden Adressen als eine Notiz mit <code>#RestauranZ/Eingang</code> an Bear (ein Tipp auf einem Gerät reicht).</li>
+      <li>Beim nächsten Abgleich landen sie in den einzelnen Notizen.</li>
+    </ol>
+    <h3>Sammelartikel oder Lokal entfernen</h3>
+    <ul>
+      <li><b>Ist eine Sammlung:</b> setzt in Bear <code>#GASTRO/Sammlung</code>, der Eintrag verschwindet aus der App.</li>
+      <li><b>Löschen:</b> legt die Notiz in Bear in den Papierkorb (wiederherstellbar).</li>
+    </ul>
+    <h3>Export nach Google My Maps</h3>
+    <ol>
+      <li>In My Maps: Menü ⋮ → «In KML/KMZ exportieren» (ganze Karte).</li>
+      <li>In RestauranZ «Export» öffnen und die Datei wählen.</li>
+      <li>«Nur fehlende» oder «Alle Lokale» herunterladen und in Google Drive sichern.</li>
+      <li>In My Maps «Ebene hinzufügen» → «Importieren» → «Google Drive». Als Position <b>Latitude/Longitude</b> wählen, nicht Adresse. Als Titel «Name».</li>
+    </ol>
+    <h3>Auf dem iPhone</h3>
+    <ul>
+      <li>restauranz.vercel.app in Safari öffnen und «Zum Home-Bildschirm» hinzufügen. Nicht im Browser einer anderen App verwenden (dort bleibt die Seite nach Google Maps leer).</li>
+    </ul>
+    <h3>App ändern</h3>
+    <ul>
+      <li>Wünsche an Claude. Änderungen gehen direkt auf <code>main</code> (ohne Pull Request), Vercel veröffentlicht sie in etwa einer Minute.</li>
+      <li>Jede Änderung kommt in «Änderungen», neue Regeln, Abläufe und Begriffe in dieses Handbuch.</li>
+    </ul>
+  </section>
+
+  <section id="regeln">
+    <h2>📐 Regeln</h2>
+    <h3>Daten</h3>
+    <ul>
+      <li>Bear ist massgebend. Die App ändert Bear nur über Bear-Links (Adressen senden, Sammlung, Löschen); alles andere wird in Bear gepflegt.</li>
+      <li>Grössere Änderungen in Bear (viele Notizen auf einmal) macht Claude nur mit deinem OK.</li>
+      <li>Bear-Tags kennen kein Gross/Klein: <code>Gastro/…</code> zählt als <code>GASTRO/…</code>. Nach dem Umbenennen eines Tags liest der Abgleich alles neu, weil Bear dabei das Änderungsdatum nicht anpasst.</li>
+      <li>Gelöschte Notizen können zurückkommen, wenn ein anderes Gerät eine alte Fassung synchronisiert. Dann einfach nochmals löschen. Ebenso können iCloud-Konfliktkopien entstehen.</li>
+    </ul>
+    <h3>Küchen</h3>
+    <ul>
+      <li>Tessiner Grotti und Osterie: <b>Italienisch</b> (kein eigenes «Tessinerisch»).</li>
+      <li>Vietnamesisch: <b>Asiatisch</b>. Mexikanisch und Peruanisch: <b>Latino</b>.</li>
+      <li>Brunch ist eine Küche (<code>#GASTRO/Küche/Brunch</code>), kein Typ.</li>
+    </ul>
+    <h3>Orte</h3>
+    <ul>
+      <li>Reihenfolge: Zürich, Tössriederen, Lachen, Grono, Locarnese, Ticino (darunter Sopraceneri und Sottoceneri).</li>
+      <li>Weitere Gegenden (Winterthur, Graubünden, Engadin, Ausland usw.) stehen unter «Weitere Tags» → Region.</li>
+    </ul>
+    <h3>Bedienung</h3>
+    <ul>
+      <li>Neu laden oder Öffnen nach mehr als 30 Minuten Pause startet mit «Alle». Wer kurz zu Website, Karten oder Bear wechselt, findet die Auswahl wie vorher.</li>
+    </ul>
+    <h3>Export</h3>
+    <ul>
+      <li>Schweizer Adressen (4-stellige PLZ) bekommen «, Schweiz» angehängt.</li>
+      <li>Die CSV enthält Koordinaten, damit My Maps keine Adressen suchen muss. Punkte werden nicht von Hand korrigiert.</li>
+      <li>Hochladen über Google Drive, weil der direkte Upload in Safari scheitert.</li>
+    </ul>
+    <h3>Sicherheit</h3>
+    <ul>
+      <li>Passwörter und Schlüssel nie im Chat, nur in den Vercel-Einstellungen.</li>
+    </ul>
+  </section>
+
+  <section id="begriffe">
+    <h2>🎓 Begriffe</h2>
+    <dl>
+      <dt>★ Radar</dt><dd>Deine Favoriten, Bear-Tag <code>#Radar</code>. Auf der Karte gross und orange.</dd>
+      <dt>🎯 Ziel</dt><dd>Lokale, die du noch besuchen willst, Bear-Tag <code>#Bucket List</code>.</dd>
+      <dt>Ort</dt><dd>Die Hauptregionen mit Wappen, aus den Bear-Tags <code>#Zürich+</code>, <code>#Eglisau+</code> usw.</dd>
+      <dt>Tössriederen</dt><dd>Anzeigename für den Tag <code>#Eglisau+</code>.</dd>
+      <dt>Küche</dt><dd>Untertags <code>#GASTRO/Küche/…</code>, z. B. Italienisch, Gutbürgerlich, Fondue, Brunch.</dd>
+      <dt>Typ</dt><dd>Art des Lokals: Restaurant, Café, Bar, Hotel, Ausflug, Take Away, Pop-Up, Catering.</dd>
+      <dt>Ausflug</dt><dd>Wanderung mit Einkehr: Notizen mit <code>#SPORT/Wandern</code> und <code>#Route</code>.</dd>
+      <dt>Ausstattung</dt><dd>Aussenraum, Am Wasser, Wellness, Kurier (unter «Weitere Tags»).</dd>
+      <dt>Sammlung</dt><dd>Sammel- oder Listenartikel mit mehreren Lokalen, Tag <code>#GASTRO/Sammlung</code>. Nicht in der App.</dd>
+      <dt>📍-Zeile</dt><dd>Die Zeile <code>📍 Adresse: …</code> in einer Bear-Notiz. Hat Vorrang vor Adressen im Text.</dd>
+      <dt>Abgleich</dt><dd>«RestauranZ aktualisieren»: Claude liest Bear neu und veröffentlicht die Daten.</dd>
+      <dt>Übernehmen</dt><dd>Adresse in der App merken. Sie gilt sofort auf allen Geräten, steht aber erst nach «An Bear senden» und dem Abgleich in Bear.</dd>
+      <dt>Eingang</dt><dd>Bear-Notiz mit <code>#RestauranZ/Eingang</code>, die «An Bear senden» erzeugt. Claude leert sie beim Abgleich.</dd>
+      <dt>Gemeinsamer Speicher</dt><dd>Server-Speicher für übernommene Adressen und ausgeblendete Einträge (alle Geräte).</dd>
+      <dt>airdb-local</dt><dd>Der Mac, auf dem Claude Bear liest.</dd>
+      <dt>My Maps</dt><dd>Deine eigene Karte in Google Maps. KML/KMZ ist ihr Exportformat.</dd>
+      <dt>Datenstand</dt><dd>Zeitpunkt der letzten Veröffentlichung (steht unter «Änderungen»).</dd>
+      <dt>Guide</dt><dd>Vorgänger von RestauranZ (Artifact «Restaurant-Radar Zürich»).</dd>
+    </dl>
+  </section>
+</div>
+</body>
+</html>

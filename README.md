@@ -11,4 +11,4 @@ Adressen: In Bear eine Zeile `📍 Adresse: Strasse Nr, PLZ Ort` hat Vorrang vor
 
 Änderungen: `public/aenderungen.html` (in der App unter «Änderungen»). Bei jeder Änderung oben einen Eintrag ergänzen.
 
-Handbuch: `public/handbuch.html` (in der App unter «ℹ️»): Quellen, Aufbau, Abläufe, Regeln, Begriffe. Bei jeder Änderung an App, Daten oder Abläufen mit nachführen.
+Handbuch: `public/handbuch.html` (in der App unter «ℹ️»): Aufbau, Quellen, Regeln, Begriffe. Bei jeder Änderung an App, Daten oder Abläufen mit nachführen.

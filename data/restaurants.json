@@ -546,7 +546,7 @@
   "radar": false,
   "notiz": "Gestern Mittag in Schwellbrunn, gegen den Alpstein zu hats noch Nebel.",
   "web": "https://www.schwellbrunn.ch/restaurants/132299",
-  "geaendert": "2026-11-20"
+  "geaendert": "2026-12-28"
  },
  {
   "id": "49CD30E8-DAA2-4D43-A66F-74005B5E135B",
@@ -4540,7 +4540,7 @@
   "key": "engadininlainhotelcadonaubrail",
   "name": "Engadin: In Lain Hotel Cadonau, Brail",
   "title": "Engadin: In Lain Hotel Cadonau, Brail",
-  "adresse": "Crusch Plantaun 217, 7527 Brail GR",
+  "adresse": "Crusch Plantaun, 7527 Zernez",
   "quelle": "bear",
   "tags": [
    "Engadin",
@@ -4554,7 +4554,7 @@
   "radar": false,
   "notiz": "Dario führt das Hotel, zusammen mit seiner Frau Tamara, die ebenfalls einige Jahre Hotelerfahrung mit sich bringt. Als Küchenchef und Inhaber träumt er seinen grossen Traum nicht nur, sondern lebt ihn auch. Nach der Kochlehre im …",
   "web": "http://www.inlain.ch",
-  "geaendert": "2026-12-03"
+  "geaendert": "2026-12-28"
  },
  {
   "id": "56B222C3-A4FE-404F-AADE-21D53E504E15",
@@ -6927,6 +6927,30 @@
   "notiz": "Am Rank lebt der Genuss an sieben Tage die Woche. Lokale Produkte in modernem Gewand. Eine zeitgenössische Zürcher Küche, seinen Wurzeln verbunden und doch weltgewandt. Herzhaft, spannend und wohlwollend.",
   "web": "https://amrank.ch",
   "geaendert": "2026-11-11"
+ },
+ {
+  "id": "F31F2C1A-744E-46F0-A601-0C3CD694B67A",
+  "key": "kusnachtrestioannis",
+  "name": "Küsnacht: Rest. Ioannis",
+  "title": "Küsnacht: Rest. Ioannis",
+  "adresse": "Untere Wiltisgasse 20, 8700 Küsnacht",
+  "quelle": "text",
+  "tags": [
+   "GASTRO",
+   "GASTRO/Küche",
+   "GASTRO/Küche/Griechisch",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "Stadt",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Natürlich gibt es im Ioannis diesen bekannten Klassiker der griechischen Küche: Moussaka.",
+  "web": "https://www.ioannis-swiss.ch/",
+  "geaendert": "2026-12-27"
  },
  {
   "id": "E04D3AF1-4F6F-4374-8363-2E02E29F5B5D",
@@ -11432,6 +11456,28 @@
   "notiz": "Malerisch: Der Sternen im Dorfkern von Wangen. (Bild: Doris Fanconi)",
   "web": "https://twitter.com/alexkuehnzh",
   "geaendert": "2022-03-05"
+ },
+ {
+  "id": "4242D7D5-6B00-42D4-9452-AA2EA02D3E55",
+  "key": "stettbachthepavilion",
+  "name": "Stettbach: The Pavilion",
+  "title": "Stettbach: The Pavilion",
+  "adresse": "Zürichstrasse 100, 8600 Dübendorf",
+  "quelle": "text",
+  "tags": [
+   "GASTRO",
+   "Radar",
+   "Restaurant",
+   "SCHWEIZ",
+   "Stadt",
+   "UNTERWEGS",
+   "UNTERWEGS/Ausgang",
+   "Zürich+"
+  ],
+  "radar": true,
+  "notiz": "Knusprige Hülle, weicher Reis: die sechs frittierten Lachsrollen.",
+  "web": "https://the-pavilion.ch/menu/",
+  "geaendert": "2026-12-27"
  },
  {
   "id": "BFDBACAA-624D-482F-A6B4-9680FC8EEF81",

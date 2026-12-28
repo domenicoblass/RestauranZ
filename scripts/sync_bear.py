@@ -41,11 +41,13 @@ def excerpt(raw):
 def website(raw):
     for m in re.finditer(r"\]\((https?://[^)\s]+)\)", raw):
         u = m.group(1)
-        if not re.search(r"tamedia|click\.|mailto|google\.|instagram|facebook|nzz\.ch|tagesanzeiger|bear\.app|apple\.com|\.pdf$", u): return u
+        if not re.search(r"tamedia|click\.|mailto|google\.|instagram|facebook|nzz\.ch|tagesanzeiger|gaultmillau|goldenerfisch|bear\.app|apple\.com|\.pdf$", u): return u
     return ""
 
 def normTag(t):
     # Bear-Tags sind ohne Rücksicht auf Gross/Klein: "Gastro/Küche/Brunch" gehört zu GASTRO/Küche
+    # "küche/Griechisch" (ohne GASTRO davor) ist auch eine Küche
+    if t.lower() == "küche" or t.lower().startswith("küche/"): return "GASTRO/Küche" + t[5:]
     return "GASTRO" + t[6:] if t.lower().startswith("gastro") and (len(t) == 6 or t[6] == "/") else t
 
 notes = []

@@ -56,7 +56,7 @@ p { margin: 0 0 6px }
     <h1>ℹ️ Handbuch</h1>
     <a class="back" href="/">Zur Karte</a>
   </header>
-  <p class="stand" id="stand">Kurz zusammengefasst: wie RestauranZ aufgebaut ist, woher die Lokale kommen und welche Regeln und Begriffe wir dafür festgelegt haben. Die ganze Entstehung steht unter <a href="/aenderungen.html">Änderungen</a>. Stand: 28. Dezember 2026.</p>
+  <p class="stand" id="stand">Kurz zusammengefasst: wie RestauranZ aufgebaut ist, woher die Lokale kommen und welche Regeln und Begriffe wir dafür festgelegt haben. Die ganze Entstehung steht unter <a href="/aenderungen.html">Änderungen</a>. Stand: 29. Dezember 2026.</p>
 
   <nav class="toc" aria-label="Inhalt">
     <a href="#aufbau">🏛 Aufbau</a>
@@ -91,7 +91,7 @@ p { margin: 0 0 6px }
     <h2>🚰 Quellen</h2>
     <dl class="hb">
       <dt>Bear</dt>
-      <dd>Einzige Quelle für die Lokale, gelesen auf dem Mac <b>airdb-local</b>. Aufgenommen werden alle Notizen mit <code>#GASTRO</code> und einem Orts-Tag oder <code>#SCHWEIZ</code>, ohne Papierkorb, Archiv und Sammlungen. Abgleich auf Zuruf «<b>RestauranZ aktualisieren</b>»: Bear auf airdb-local vorher öffnen und über iCloud synchronisieren lassen. Claude überträgt zuerst die Adressen aus dem Eingang in die einzelnen Notizen, liest dann alle <code>#GASTRO</code>-Notizen neu und veröffentlicht; Neues, Umbenanntes und Entferntes kommt unter «Änderungen».</dd>
+      <dd>Einzige Quelle für die Lokale, gelesen auf dem Mac <b>airdb-local</b>. Aufgenommen werden alle Notizen mit <code>#GASTRO</code> und einem Orts-Tag oder <code>#SCHWEIZ</code>, ohne Papierkorb, Archiv und Sammlungen. Abgleich automatisch <b>jeden Freitag um 10 Uhr</b> (Schweizer Zeit) und zusätzlich auf Zuruf «<b>RestauranZ aktualisieren</b>». Dafür muss airdb-local wach sein, mit offener Claude-App und offenem Bear (über iCloud synchronisiert). Erreicht Claude Bear nicht, wird nichts veröffentlicht und Claude meldet, was fehlt. Claude überträgt zuerst die Adressen aus dem Eingang in die einzelnen Notizen, liest dann alle <code>#GASTRO</code>-Notizen neu und veröffentlicht; Neues, Umbenanntes und Entferntes kommt unter «Änderungen».</dd>
       <dt>Neues Lokal</dt>
       <dd>In Bear eine Notiz «Rest. Name» mit <code>#GASTRO</code> und Orts-Tag anlegen, nach Wunsch <code>#Radar</code>, <code>#GASTRO/Küche/…</code>, einen Typ wie <code>#Restaurant</code> und eine 📍-Zeile. Beim nächsten Abgleich ist es in der App.</dd>
       <dt>Gemeinsamer Speicher</dt>
@@ -136,6 +136,7 @@ p { margin: 0 0 6px }
       <dt>Sammlung</dt><dd>Sammel- oder Listenartikel mit mehreren Lokalen, Tag <code>#GASTRO/Sammlung</code>. Nicht in der App.</dd>
       <dt>📍-Zeile</dt><dd>Die Zeile <code>📍 Adresse: …</code> in einer Bear-Notiz.</dd>
       <dt>Abgleich</dt><dd>«RestauranZ aktualisieren»: Claude liest Bear neu und veröffentlicht die Daten.</dd>
+      <dt>Freitagslauf</dt><dd>Geplanter Abgleich jeden Freitag 10 Uhr: Eingang, Abgleich, Veröffentlichung, ohne Zutun.</dd>
       <dt>Übernehmen</dt><dd>Adresse in der App merken; steht erst nach «An Bear senden» und dem Abgleich in Bear.</dd>
       <dt>Eingang</dt><dd>Bear-Notiz mit <code>#RestauranZ/Eingang</code>, die «An Bear senden» erzeugt. Claude leert sie beim Abgleich.</dd>
       <dt>airdb-local</dt><dd>Der Mac, auf dem Claude Bear liest.</dd>
